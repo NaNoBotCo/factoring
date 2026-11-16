@@ -1,6 +1,72 @@
 {
- "fetched": "2026-11-09T16:52:05+00:00",
+ "fetched": "2026-11-16T16:25:57+00:00",
  "arxiv": [
+  {
+   "title": "The Möbius function of factorizations with a simple prime factor",
+   "url": "http://arxiv.org/abs/2611.18194v1",
+   "date": "2026-11-13",
+   "authors": "Madjid Mirzavaziri, Daniel Yaqubi"
+  },
+  {
+   "title": "Proof of the Quasi Riemann Hypothesis using $\\mathbb Q[i]$",
+   "url": "http://arxiv.org/abs/2611.16665v1",
+   "date": "2026-11-12",
+   "authors": "Xin Hang Ji"
+  },
+  {
+   "title": "Learning Quantum Hamiltonians from the Dynamical Structure Factor",
+   "url": "http://arxiv.org/abs/2611.15859v1",
+   "date": "2026-11-11",
+   "authors": "Nisarga Paul, Thomas Schuster, Jason Alicea"
+  },
+  {
+   "title": "What You See Is (Not) What You Got: The Human Factor in PDF Signature Verification",
+   "url": "http://arxiv.org/abs/2611.15472v1",
+   "date": "2026-11-11",
+   "authors": "Jakob Heher, Emanuel Pichler, Stefan More"
+  },
+  {
+   "title": "The Quantum Euclid Algorithm and its Application to Factoring",
+   "url": "http://arxiv.org/abs/2611.15387v1",
+   "date": "2026-11-11",
+   "authors": "Asma Al-Qasimi, Daniel F. V. James"
+  },
+  {
+   "title": "Dephasing-Induced Melting of Crystalline Spectral Form Factors",
+   "url": "http://arxiv.org/abs/2611.12888v1",
+   "date": "2026-11-09",
+   "authors": "Preethi Gopalakrishnan, Adolfo del Campo"
+  },
+  {
+   "title": "Brief introduction to post-quantum cryptography in industrial applications",
+   "url": "http://arxiv.org/abs/2611.12479v2",
+   "date": "2026-11-09",
+   "authors": "Mateusz Żarski, Jarosław Miszczak, Ilias Cherkaoui, and others"
+  },
+  {
+   "title": "A reachability criterion for spectrally factorable SPDC in coupled waveguides without periodic poling",
+   "url": "http://arxiv.org/abs/2611.11086v1",
+   "date": "2026-11-08",
+   "authors": "Qiang Sun, Ke Wang, Andrew D. Greentree"
+  },
+  {
+   "title": "PQC-Corpus: A Dataset of Linked Development Histories for Post-Quantum Cryptography",
+   "url": "http://arxiv.org/abs/2611.10966v1",
+   "date": "2026-11-07",
+   "authors": "Souhardya Saha Dip, Moshood A. Fakorede, Umar Farooq"
+  },
+  {
+   "title": "A quantitative two-interval criterion for the Riemann hypothesis",
+   "url": "http://arxiv.org/abs/2611.10726v1",
+   "date": "2026-11-07",
+   "authors": "Payam Danesh"
+  },
+  {
+   "title": "QUASI: Post-Quantum Quorum Attestation of Pre-Validated Statements",
+   "url": "http://arxiv.org/abs/2611.10403v1",
+   "date": "2026-11-07",
+   "authors": "Maksym Ioffe, Dahlia Malkhi"
+  },
   {
    "title": "Empirical Assessment of Post-Quantum Cryptography Adoption Status in TLS",
    "url": "http://arxiv.org/abs/2611.09707v1",
@@ -20,8 +86,8 @@
    "authors": "Monit Sharma, Hoong Chuin Lau"
   },
   {
-   "title": "SoK: Post-Quantum Cryptography (PQC) Integration in Software Development: Approaches, Gaps, and Future Directions",
-   "url": "http://arxiv.org/abs/2611.08442v1",
+   "title": "SoK: Assessing Post-Quantum Cryptography Adoption in Software Development: Standards, Lifecycle Coverage, Deployment Maturity, and Evidence of Readiness",
+   "url": "http://arxiv.org/abs/2611.08442v2",
    "date": "2026-11-05",
    "authors": "Shakya R. D. N., Craig Costello, Nalin A. G. Arachchilage"
   },
@@ -114,92 +180,122 @@
    "url": "http://arxiv.org/abs/2610.38632v1",
    "date": "2026-10-28",
    "authors": "Mariana do Carmo Barata Gonçalves, Valderi Reis Quietinho Leithardt"
-  },
-  {
-   "title": "Understanding Post-Quantum Cryptography Adoption: Practices, Challenges, and Evolution in Open-Source Software",
-   "url": "http://arxiv.org/abs/2610.38054v1",
-   "date": "2026-10-27",
-   "authors": "Souhardya Saha Dip, Moshood A. Fakorede, Krishna Upadhyay, and others"
-  },
-  {
-   "title": "Shor's algorithm compiled on cat qubits: 22 593 qubits for RSA-2048 in 3.14 days",
-   "url": "http://arxiv.org/abs/2610.37839v1",
-   "date": "2026-10-27",
-   "authors": "Axel Pappalardo, Dahmun Goudarzi, Victor Hertz, and others"
-  },
-  {
-   "title": "Factorization of Elliptic Divisibility Sequences via Modular Curves",
-   "url": "http://arxiv.org/abs/2610.37191v1",
-   "date": "2026-10-27",
-   "authors": "Betül Gezer, İpek Çolak, Osman Bizim"
-  },
-  {
-   "title": "Developing a Dynamic Multi-factor Authentication System for Securing Smart Organizations",
-   "url": "http://arxiv.org/abs/2610.36926v1",
-   "date": "2026-10-27",
-   "authors": "Mohsen Saffar, Hamid Reza Naji"
-  },
-  {
-   "title": "Beyond LWE: Post-Quantum Assumptions under a Counterfactual Break of the Dihedral Coset Problem",
-   "url": "http://arxiv.org/abs/2610.36731v1",
-   "date": "2026-10-27",
-   "authors": "Ramses Fernandez"
-  },
-  {
-   "title": "They Will See Johnny's Message: A Measurement Study of Post-Quantum Cryptography Across Email Delivery Paths",
-   "url": "http://arxiv.org/abs/2610.36145v1",
-   "date": "2026-10-26",
-   "authors": "Jaehwan Park, Sunghyun Park, Kevin Nam, and others"
-  },
-  {
-   "title": "Rank-one Factored Gradient Descent without Restricted Isometry: Application to Quantum Pure State Tomography on Multi-Qubits",
-   "url": "http://arxiv.org/abs/2610.34696v1",
-   "date": "2026-10-26",
-   "authors": "Takahiro Kajisa"
-  },
-  {
-   "title": "Exploring topological features of a complex network of prime factors and composite numbers",
-   "url": "http://arxiv.org/abs/2610.33873v1",
-   "date": "2026-10-24",
-   "authors": "Carlos Daniel Tamayo-Castro, Aldo Ramirez-Arellano, Juan Bory-Reyes"
-  },
-  {
-   "title": "Securing Edge & Physical AI: Post-Quantum IoT Blockchain for Mission-Critical Cyber-Physical Agents",
-   "url": "http://arxiv.org/abs/2610.33862v1",
-   "date": "2026-10-24",
-   "authors": "Kürşat Çakal, Suat Özdemir"
-  },
-  {
-   "title": "Admissible Subspaces for the Collective Haar Twirl: Schur-Weyl Classification and Heredity under Tensor-Factor Reduction",
-   "url": "http://arxiv.org/abs/2610.33553v1",
-   "date": "2026-10-24",
-   "authors": "Sayantan Ganguly"
-  },
-  {
-   "title": "Bounds on polynomial approximations of the discrete logarithm function",
-   "url": "http://arxiv.org/abs/2610.33452v1",
-   "date": "2026-10-24",
-   "authors": "Swastik Kopparty, Rishabh Kothary, Ashutosh Shankar"
   }
  ],
  "news": [
   {
-   "title": "Niagara Networks Launches 90 Gbps TLS Decryption With Post-quantum Crypto - Quantum Zeitgeist",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLWw1VmdtNnkzWFh5bkdBNlo5ODlUVGNCS0xwMFdOR1FTZWVxd2YzWkR2TkJlSVlaV1lIc3UzRmpfcnRLeTZ4SG5XU05GSE91RFNCWWhoeXI1OFhUX3llMG9OUTdqT1NNREpXemlxSTh1MW5zOElTalRMMmp2eTE0Xw?oc=5",
-   "date": "2026-11-09",
-   "source": "Quantum Zeitgeist"
+   "title": "Why the Path to Quantum Resistance Runs Uphill for Wallet Manufacturers - unchainedcrypto.com",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOclJZNGRqdnNXdUphQm9DdWxBWEhqUjN6TGxrdFJjNU0tTmNBZUZDRHVNdnUyaG5zbHpBUm5NY3hpejkyNmdFdWk3a1ZTeGhXQ0ZjVmx5NHZFLV9oZzB2cWV1dkRwellZSEJaYXd6S1Z5bkM5UkJXVFRFRGVYcGpZNTFCX3lpNUN0ZXA2Q21rRnF4T2M0d3VmekFhdzBieW4xRXc?oc=5",
+   "date": "2026-11-14",
+   "source": "unchainedcrypto.com"
   },
   {
-   "title": "Bitcoin Cash price in focus as post-quantum proposal nears review date - ad-hoc-news.de",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbE10bi1XRmw3WW5heFpSOXF2cXJ4WGJQUzZkNFpld0F3OFNfSm1IRnhvZEEteS01QjViR0V4SldiWVBmbVBFWE9UeGh6MU9pbGtIdVRzeGhEdGZrZW9OWHlQcjd0NDJteHNNX3NIZlprbi1FTDFVZTdUaEtEaFRycVFCTkFkbVZCR3ZKOTFKUkp4Y2dLSnVNeTRHQUFJSDN1ZWJETUJTRE5CWGZ0ZzFKWklXbm9JWXJxOUR1RjFKdGdxLW4ycF9DVU9RNWI?oc=5",
-   "date": "2026-11-09",
+   "title": "Making Bitcoin quantum resistant is necessary for resilience, Alex Krüger argues - Traders Union",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcFEtUnljS0twVzhHRjRCbTN6bWM2WTYzaUQzeWlMdWU5Zmt0a3M3ZVNSbTRHYVlRekJabUdKY19IRGZNNzBrekx6Q19YSkpBaEU4ZlYwMEU2X0l4RmlHUTJXLWw0WUNVN2w5djRaM0xSQ2tfQzhQQkJWZVJvY0poM1NKaGdGNXpHNE1TcWQ1VUtROG5tbmc?oc=5",
+   "date": "2026-11-14",
+   "source": "Traders Union"
+  },
+  {
+   "title": "Bitcoin Quantum Landmines: Developer Proposes BTC Theft Trap - KuCoin",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTWFSS1J2SUVhZmdFV00tcWZnNnR1a3VfZFpQdkRXbmt3X1lmSy1CU2NrazdHeFViakg5Q0tCeWpLQmtRa3JpWmNvUmgwaGp6YVp1MjRGVjd4Qi00alZTTm4yeDRyeXlBV3BFcUZJTW1UOW00aExpcTJINjZRc1VxX0hYVks?oc=5",
+   "date": "2026-11-14",
+   "source": "KuCoin"
+  },
+  {
+   "title": "Coinbase Global (COIN) Upgrades Bitcoin Custody To Post Quantum Security - Simply Wall St",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY2U0QVhPc0hNNFVKaTU5NGNlcUtub1pEVjZVT3AxSTRJdGlicGRaVW9kREp6ejFNU3hXZGZCVnpxLTdQVkhoNzRfeHNXMHNyNjJKVEN1cU85QjNkVkFnU19GTkR3ZUdMV2FrT0hBNDNzMjY2OEV1WU5XT1ExUTMxUElILXFJR3JFVnl5LUpwdzJnMjFrY0FXMldCNXZHVkluVC1UVmcyRW5FR1Y5bWlHQ19ZVjJxN1BxODJTbVUtM19OTUo3eTdadHFLQlk2WE80X1FqMEZvMUJPaGh1TS1WQUxR0gHnAUFVX3lxTE5qMlBVQ1JWTGdmSGJ6YVRyWTNXSXdNcmhaY3BwV1Juc2tjcUVNRm90NlZTQl83R1gtcHJGeFFEWmdMOWY2Vl9tZE1uNWdLVWJCSl9HYU93ZkU4Szh1UWJzcXFmcUp5OHVwRll1VnJsZ1FEVnJXQmRMNF9QLU11ZmVqUTFoZzBNeFNIblBWR1VHaVk4dGVWV3ViR1lTWXo2eGhKekhURldrd1BuX3N6RW84UFZINGF2MTY5VHVzWTYwd1Q4VjkyWFZkYVM5dkxZYXlMSng4aVlocEwta2E5N3V3LW5Da2ZlWQ?oc=5",
+   "date": "2026-11-14",
+   "source": "Simply Wall St"
+  },
+  {
+   "title": "Strategy Repeats That Bitcoin Could Adopt Quantum Upgrades If Needed - TOKENPOST",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZbFJvNkJtNVF6YzE0VTFaUDFRNVdmY1VxUDR6SWFFUTRTWXNaQWVQVmE5UzhWaUF5eU9mc00xVDh0c3k5c3Mta09WSzV6Mm5pZHI4b1ZSTnlFNm8?oc=5",
+   "date": "2026-11-14",
+   "source": "TOKENPOST"
+  },
+  {
+   "title": "Strategy Says Bitcoin Can Upgrade to Fight Future Quantum Threats - Crypto Economy",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbzFtQ25MemI2d01yUnc3NE14T3dwTWlKMXVoMW01UjMtWGM0b2J5Q1FJMzBGWDdwZHBlZDRSb0I1UzJPTjgzUk1JNllYdUFhUFBxWERCX2ZGcnJuSHVWS1ViZDRNd3ZXcExrdWlkQkxrY1ZkcHF0TXNDTGh4THRIRFJKTWxfekszczB6Y2doU2pGbl8xTkVrUg?oc=5",
+   "date": "2026-11-14",
+   "source": "Crypto Economy"
+  },
+  {
+   "title": "Strategy and BlackRock Back $15 Million Bitcoin Security Fund as Quantum Debate Heats Up - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UUUJSRkJLRDVWUWRvNFJjNElBZ2ZOM0dPZm5GSGhnYlViTnNmYWczS1VMMTRPazZ6bjY1YzBtSFJxckxqOGdTNVktaWJ5ck9BeGlZdHZpc3ZXcUNMcmFtYjdTa0lTN0xabTQ1OTVacVFTSGtuMUE?oc=5",
+   "date": "2026-11-13",
+   "source": "BigGo Finance"
+  },
+  {
+   "title": "Strategy Sends Crucial Message on Bitcoin's Quantum Security - U.Today",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcGgtUmJOOFd2T3RZZGtqM2ZCSU5KeTlQeURnNF80WE1BUjNHWk1yNmVzc0J5Q2ZDUU1EUGpIaXJwMFBlWmdKcm1TZ2l6Z0hTX2tOb1lmblJXcG5mbWlGSG9QYk5wYWwyenduMXNNRldMMUl2N1hpWEp2RFV2dmZJddIBhgFBVV95cUxNZ18tWXZFX29Id1RRSFZ2ZDkwQm9UUVliTXB3WWV3eDBUQVF4a0l5ZnR6ck0zLWNjY0F3c0lyM3k5WEREMi13S2tqdWZOOGZEOEUyOWhuVV9qclZZb2dfYkwxRTZaV2MwTngtMkJsdWpkTUxVWDJkV1R2NncxV3JMTXN4ZVdCUQ?oc=5",
+   "date": "2026-11-13",
+   "source": "U.Today"
+  },
+  {
+   "title": "Bitcoin Cash price in focus as quantum-signature proposal nears review - ad-hoc-news.de",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOVBEb2F1Q0l4V3RRbTVvZGVrdERPUHd5T29LTXhJRnd1bEg3UHlQbEtYTGJrOWg1b0x6U0ZkVXU5dWtNOWFianNEejZmUEloQ05sTVB2bzFWc29LcHNQSnJiYTIyUlpEQi1Ra21uQjJ2OWRBWTlSb29JY2VMOEYwMGxXRUp3ZFhWdDViUjlmeHJ1OFlvbGg5cnFRYXVrOTMxTERSYnJnd1VOVFdkVXltSE9naFV0UElBeVhmZDNQYjM3M2FjYVFNSV94VzE?oc=5",
+   "date": "2026-11-13",
+   "source": "ad-hoc-news.de"
+  },
+  {
+   "title": "XRP Unveils Quantum Security Plan That Could Cost $255,000 - BeInCrypto",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VTmJHU3NEOHNUZEFadTJBbnp5ZWhTVWhVend4YmdEMW9uVjlKOEt4cnlJUnZ2RkFTd2hqbjZIMTFNdFVhQUlOaDB5ZElqLUVZYmpNak9mWk1idFVZNFU2QzZjR0hZNkpaZ1JfRVFjZw?oc=5",
+   "date": "2026-11-12",
+   "source": "BeInCrypto"
+  },
+  {
+   "title": "Trezor Weighs Defaulting to Bulkier Quantum-Proof Signatures as Bitcoin Upgrade Looms - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EQ0pyc1Z2ZU11VU1Cd0R2dmgxcTdnV3ZNT0J5VWJBYWxNTlZkcmJTWERJMFV0NW9OdEEzZVNpRUYtZVNzNkZCcHM3bnFYRkY3NkRZb21UbU5lM3VCV25CTXVyYld2RlFnb2lnMzh2czVDV2R1cmc?oc=5",
+   "date": "2026-11-12",
+   "source": "BigGo Finance"
+  },
+  {
+   "title": "Bitcoin Cash to decide on quantum-resistant upg... - Pluang",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVFlRT3dBaUtKUm1ZZENvMUx3cHBaSDVaM3NfWVB3eTZ5R0ZPLUlZSU9WakE4d0xHbUIyc2dnWlFIU0VESW1UY0dMQkMzOElSRGxWY3pIWVE4T3ZRek1OQndsM011MzRwS05XT3pZTlh3eXVrV21BTHlMcW9zSExjSW9OREZkaTFJSC1UZ2JVemY4NUU?oc=5",
+   "date": "2026-11-12",
+   "source": "Pluang"
+  },
+  {
+   "title": "Bitcoin Cash quantum signatures: lock-in due November 15 - CryptoTicker.io",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3R2pZWl9JRjEwTWRBajhRWFRhRkFSUW9Rc1lfakF2MVM0LUVuUmhBbnRfcnVKblJfaVlvd1U2bW13Z3VXYnVBdm1pMEpmWThaRmRCcS0xLUZrR0I2RDY5RXdzZUlBMTJhQVZDd3llUmZRZDFvRXc?oc=5",
+   "date": "2026-11-12",
+   "source": "CryptoTicker.io"
+  },
+  {
+   "title": "Bitcoin Cash price in focus as quantum-signature review nears deadline - ad-hoc-news.de",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVHlPbGlCZlRzMV9HY0JuUk5lTDJPTy11ZF9rWmFKNU9kbTJvSnp5WnI3THVfUzlPdTFvYXNQejJ1S1VmS1g0MUpRRGt6SWpESnRPYmFob1JEQTkwZFBvbzJrekdYb2g0cWtIN0luMWhzMDdPXzdCc2ptelR3aXdWUGxaT29uVm1udkYwaS1fbG9FUmp2MWVwNmZPTFYyN3Y2SGtVZ004Z1I4NC1NVnI1TVZXOU1GY1htQ1lfdmU5eUZsd2J1YnRTYUxCQmM?oc=5",
+   "date": "2026-11-12",
    "source": "ad-hoc-news.de"
   },
   {
    "title": "Our Estimate for Factoring RSA-2048 with Cat Qubits: Pushing the Frontier Between Size and Speed - Alice & Bob",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUkt5M0h6X082X1RlWDByWnVQOVVEWTZDaDcyaTJKSkZoS3VNNGt5WUR2VG10NFRfZVVVQXhTeFdoNFQ0Q2R4bEZSZmc2QnloXzB2MF9WVTlDYm5KVGdUMzB0WkstUUdnN1I5YUpseExESFRfYVd3MmJLbE11WURWOEFwcnYzX1pVLVRBUFVNQm5JRTYxQ1RGeXQwUnFFWUU1WFQ2TVotbXoyS1RjNEVSWGVPQld0R2RwbDVaSXlCOUw?oc=5",
-   "date": "2026-11-08",
+   "date": "2026-11-11",
    "source": "Alice & Bob"
+  },
+  {
+   "title": "XRP Ledger Targets Quantum-Resistant Upgrade by 2028—The Risks and Costs - Bitcoin News",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYlR6RFptSVF2RGJKN3l3VkJINVpzNDhlcUtWTG5DZXgxOFRvT2VVYktncGFPS0czbFJ5b21ERkx0cGtsOFI5cXBfa1BQWmlhNzZQZHF1TnZnMXRqLUZWU2hsRkd4SkRrMFkzakhhODQ2OGVUbUxvSE9XSXV4M09oRjQ3RjZHaEtabkRfaE1BX01Qa3p5?oc=5",
+   "date": "2026-11-11",
+   "source": "Bitcoin News"
+  },
+  {
+   "title": "7.1 Million Bitcoin Sit in Wallets a Quantum Computer Could One Day Crack. Is Yours One of Them? - 24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPa0s5UmU4cHJpd01Yb0k0UVNKUGd2UlN4c2k1VVdEQ1AyekNLYUxHY3NhUU8wSk5ha0hJQjlRanZ2VFJxRmVJYThKZnRWUlF2X2FLdnl6TzJUalVfY2Y4UHlNWmV0ZmhuUmlXa3hGdTlvT3BCQ3FUOHVUaGVfYjRRZHJVVTRlUFNONGpIT1NpelJZT3lrSnluUmY1NFVjQ1l1V1ZPU0h4ekpZYWw4VWVLenRuY2FxNm9KWlQwM3RwVDBvTGlRbVVEa0ZjLXl1SnBkenF6N3N2UlJFSldfMjNEalk1dWx2cXdh?oc=5",
+   "date": "2026-11-10",
+   "source": "24/7 Wall St."
+  },
+  {
+   "title": "Bitcoin quantum exposure reaches 35.4% of supply: Glassnode - Crypto News",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CaHFJOUNaSjQwTC1Dc1BldFl4YTh4Nk5KSU1kaXEyTTBxRkFsSllZSzdRWDZYelZZUmJ5X0VMT3BDQ1dDTnZVMzVja0hRTnhFSktLNXdqSlcya0dRS2tZQkgxRzI5UXpybDZIWEhn?oc=5",
+   "date": "2026-11-10",
+   "source": "Crypto News"
+  },
+  {
+   "title": "Bitcoin Quantum Risk Rises as 7.12M BTC Have Visible Public Keys - Coin Edition",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOTFuS044R1AwS2VYSzRpRUZzZUg3TjhOdlAweFY0a2VGWWRSRG9sWFpHeEhVMW1sZnJVUkU5dXVIYlBRUVZpc1E4NmlOZi1uYm8tLTY1NW5iNDZReWh3YVhpRGlUR0ViUUltak1UbkpPV2dWUDNWMUdPeHNyNTBzNkZyVzRSQUozbjNXbnR5TmVRaU0?oc=5",
+   "date": "2026-11-10",
+   "source": "Coin Edition"
   },
   {
    "title": "DeepMind reveals two flaws in 1024-bit RSA, 2048-bit keys stay safe - Pasquale Pillitteri",
@@ -208,58 +304,16 @@
    "source": "Pasquale Pillitteri"
   },
   {
-   "title": "Existing Bitcoin hardware wallets can generate quantum-resistant signatures, aiding future security. - Pluang",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYmxFZC1sZ3R2aFVyTlZRUkZKWXpUTFdVWURrSll3T1ZmR2tlRmtpT0stSXFEczhLYUx4MlMtNWZORUpKREl6MzNpMFM4NXR6dG9zQWtXRXUzSmQ1OXFHMlZkbk1jdV9tUU50TVF4alZPQllfYkwzZUpONmp6dGxMeUZTWUpsZW80cG96TzlRWjliVWxRZk5fcHp3WXM?oc=5",
-   "date": "2026-11-08",
-   "source": "Pluang"
-  },
-  {
-   "title": "Can Bitcoin Survive Quantum Computers? Researchers Just Tested Today's Hardware Wallets - Coinpaper",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcWFwY0FoNXNmUDQ1Z0VTWGMzcVF6eUtGemZWSER2aHBHSWozOTFhbUIzMEtuR0VIYVZ6c3pRd2NRcl8yTVcxSlZaWHRBdGQ2ZU10bkR4NUIwclNQUF9UZmxkZjYwdkx6Z3l0UXladzA3Z0hOYVdPX2I2SWdBZ3BIM0U4eV9VbE0yNEpxNU1XS0F5dERXVkZuY0dMMXRLVGtOSTN0cGQ2ZURCX0g0RmxDT0pkdjU?oc=5",
-   "date": "2026-11-08",
-   "source": "Coinpaper"
-  },
-  {
-   "title": "Introducing post-quantum security to Bitcoin leads to major downsides, experts note - Traders Union",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM0RnZ25mc2dMc3JuNXFEQ0xfdE0yU2RvWjVhOFV5dmpPX2hzYnZrV1ZJbVhzMHA5OS1CNlBEVXBxbU1ra2VBX2J2N3dOcXNUVlllbEVITGNQR01wbU8xYWxkaHNjV0J3RGE4eDE3WFFxb3lXWldOT1owV1dCWV9naGZ2VmNQNmdsbjIwNDBydWM?oc=5",
-   "date": "2026-11-08",
-   "source": "Traders Union"
-  },
-  {
-   "title": "Bitcoin Cash price in focus as quantum-signature proposal enters review - ad-hoc-news.de",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTmdYWU1lSlM1MFlJZm9qMTJSWDdsZDVzbHFBajQ2Sk1Gd0pwOTRKLTI0dFFUZ1pwQVdxN19GajhYT1I5bkwyLVFOdjVCLW83cmpuWlcxc0pia1FSOUctd3U3N254aUJZZmRDWmRmRms1YWl3bFpwdlRZMFhmUGdPZHhTbHVyMGZiQWpaMDc1WTg5WC1ySkV2bjMtV19SU210bUVOVEhGQ3RDOWQ3WHA5UmNCb20xR2RMejcxcWZ6aFlySDhZaWlPcWt6cGF4dw?oc=5",
-   "date": "2026-11-07",
-   "source": "ad-hoc-news.de"
-  },
-  {
-   "title": "Blockstream names Falcon-1024 its top quantum-resistant signature pick for Bitcoin - Crypto Briefing",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdDc2X2t0OXVSSTJWMzdmdjkxa1QxdjR2UWplY2lJcnZvZWZudnA0LTJpSnBHVjk0NGlmNXlMdnlOWl9ZNHpzMmRlTlk1Y25HMnpWcUxVcUtfY3FUM0VCaVJkRWZaN0xKZGFDWnlhVDNOM1BUZDdfQmFyOFpHbkNmX0FxdFc?oc=5",
-   "date": "2026-11-07",
-   "source": "Crypto Briefing"
-  },
-  {
-   "title": "Developer Proposes ‘Quantum Mines’ Mechanism to Protect Bitcoin - ForkLog",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ29mYWhYRWtMbl84d20tUzAwbi1LMzIzNWxNLXJYUTBZeWxPSmRKei1ZcXkwMzRlSEZ5eVprOVNVdEFPeFBONEJJc1ZIcnlvTlRkYmhDeWh6clZ2cW1scHJkT185VmpIVk43VjZLdzZpbWxvc2R2OEFJdGNfS1E3N19kYXFKMFFray1mbmpB?oc=5",
-   "date": "2026-11-06",
-   "source": "ForkLog"
-  },
-  {
-   "title": "A Strange Quantum Theorem Has Killed Einstein’s Reality",
-   "url": "https://www.quantamagazine.org/a-strange-quantum-theorem-has-killed-einsteins-reality-20261106/",
-   "date": "2026-11-06",
-   "source": "Quanta Magazine"
+   "title": "Quantum Computer With 22,593 Cat Qubits Could Break RSA-2048 in 3.14 Days - Around Prague",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV2w4SXdKamkxNXhWRF8yS1RlR0dVNTJ1NVVtbmFoVkpLZzlWaTUzOGJ1djhaVHhYZk53cnQ5bGU2N3ZZTFdhcHpCVHFfQlBZMEVFaG91ZXhQbTFhSEpmdVNMd0gxbHc0dFVpaUVHWE42a09ZV3NDbk91VU9TR3VsT2hXcnFGRUpEa1ROWFVhY2VRZXBTMkZZNXJ4dU5sNFN5Q2JKOW9fa3V5NmhGWGg2NUJrbw?oc=5",
+   "date": "2026-11-05",
+   "source": "Around Prague"
   },
   {
    "title": "Researchers estimate RSA-2048 could be cracked in 3 days — ScienceAlert - UA.NEWS",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb3dsTjRfUHVZajFFVmJQR2xkWUY1MzJraVNjUjBiNVFZYllkRlhNNTN5NU5yUnVBRVdJS05GSXdZZlVMMkNlTGVCUUI5UnprOEl2U2N6U2VkOXJIU3Zyb1hFa2x2bjYwWV9DQ25abUxQYUNmdlVIWGpuWDItaHRFTGNqaXM0R1ljWUdZSW94UTVnNFVhT1JEOHhRLXNCR3At?oc=5",
    "date": "2026-11-05",
    "source": "UA.NEWS"
-  },
-  {
-   "title": "Quantum Computer With 22,593 Cat Qubits Could Break RSA-2048 in 3.14 Days - Around Prague",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV2w4SXdKamkxNXhWRF8yS1RlR0dVNTJ1NVVtbmFoVkpLZzlWaTUzOGJ1djhaVHhYZk53cnQ5bGU2N3ZZTFdhcHpCVHFfQlBZMEVFaG91ZXhQbTFhSEpmdVNMd0gxbHc0dFVpaUVHWE42a09ZV3NDbk91VU9TR3VsT2hXcnFGRUpEa1ROWFVhY2VRZXBTMkZZNXJ4dU5sNFN5Q2JKOW9fa3V5NmhGWGg2NUJrbw?oc=5",
-   "date": "2026-11-05",
-   "source": "Around Prague"
   },
   {
    "title": "Alice & Bob study: quantum computers could break RSA-2048 - NewsBytes",
@@ -274,30 +328,6 @@
    "source": "Alice & Bob"
   },
   {
-   "title": "Ethereum Post-Quantum Transition: Justin Drake Hopes for December 2028 - Altcoin Buzz",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaFNfbzlQM29Ud2pQa3MwdHpETzB5VzRQejJfclRpVDVjVllManBnN2ctandSczhqY09jVHB2cHY1a2d0ZjlKdlJ4Q044NnhadjFpQV9za2dvTnhfN3JpTUx5MDA0STZzejRPMllyX3kwZzBKWE04RXFudTltaWFGZkVYZlY3eGd2eW1ZMzU0Y1dNZllkTnlPckVTVWg?oc=5",
-   "date": "2026-11-04",
-   "source": "Altcoin Buzz"
-  },
-  {
-   "title": "Ethereum targets 2028 for post-quantum transition, a year early - Crypto Briefing",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BSHlQSHFsQnQ3Z1p5QXJ2WDNqOFdXWndKZXF2QzgxRF9jYXU4Q3ZLNHRfOGRmX1QyYVI2SHBGZVBCRHZKX2F5NEtiemxJaU9Sdk1xTERSckh1c1pENmNmY2pLUzAzNGJFVjRLZXp4VFR4V0k?oc=5",
-   "date": "2026-11-04",
-   "source": "Crypto Briefing"
-  },
-  {
-   "title": "Justin Drake Targets December 2028 for Ethereum Post-Quantum Shift - Crypto Economy",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd1YtSDNybnd3dFRqX3pfeFE4aGdiWDEwV1pydk1xczRJWnVMb2x3bzNvUDh2aUtodGZ4Z2tNVnhvUjBmSVN5cW5JMW5udERwSlFURFlHTjdHb0IxSHp3RUpaMC1FWVNoTUx6dnNpSFhGTzZJY0NWa3hzWjJ0QXJZbg?oc=5",
-   "date": "2026-11-04",
-   "source": "Crypto Economy"
-  },
-  {
-   "title": "Alice & Bob Estimates RSA-2048 Could Be Factored With 22,593 Cat Qubits in 3.14 Days - XenoSpectrum",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkSDBVdmtaeXZybHVPTThiSWhLeXVkaS1fbDhfYlFfSllQUy1pM3h2cHJua3VQX25WbzhGMnJkcU1XLThab0NTZHpVUnJsNDFUSElHajhMUzI5Vm5TSHBIU1N5YnRiaHp1?oc=5",
-   "date": "2026-11-02",
-   "source": "XenoSpectrum"
-  },
-  {
    "title": "Alice & Bob Demonstrates End-to-End Shor’s Algorithm Compilation Requiring 23,000 Cat Qubits to Break RSA-2048 - Quantum Computing Report",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNVZ2VFFOUUdjakRGU253YVlBSFhZM0VtNVkyQ010d25MYW1yRlB6UG9WbkF4U0g5WjByQkFHelJiNWVqbWFheXctX28zaHJuVXBvaUlsWlVGbEo1cmZQTDlVbnlfaVM1dThRTzM1QkMwV1lGSExBaTNkZkZLbmY1TlQ5amlPZ3Z4d1BMdkx0SmU3Q3UzNmVmSjZwTFlSNDVTQWdTb3hia1paWGJBdGRsZlNIWUg3TTFSNUdmM1hQNG1Yblp1Z1F4eVpLSk9hbVVxYTlVYTVNWEp2QdIB3wFBVV95cUxNMmdlNzBqUm4xMjFFTG51TlhWdkp6R1VqRk16SUdneExkOGVyVmxTN21TVlpORjRkYnM1b0JLXzk5cGpzaWZVSVFQalhSUzFmNkRqTXFhWmYyYk5GRnhpM2UzWTYzWmpFdjBGenI0cFlmcHhxWTNOeXRfZTdOU0J6QUZSekdxa2V4SmpIQXVJdVZ4UVppTDMxWmpzeUpGbXIxOGt6RE04d3JQWGVlNnI0NXRiTmJFVHRiOXFQak16VklLOHFBN0RRTUlGQXFCRWRNVXNOQmltMVN5OVNKWVk4?oc=5",
    "date": "2026-10-30",
@@ -310,16 +340,16 @@
    "source": "BankInfoSecurity"
   },
   {
-   "title": "Alice & Bob Estimates 22,593 Qubits to Break RSA-2048 - The Quantum Insider",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdC1TUlgzWGlLbHQwQXAwUU9FMWRValB5S2MxMWRHRWZUcmplcEZlYkJwOVRuZ0dHVXhNRVR1TVp6aFgxa2JoRlJUWlBSTlJjSEVuVS1peElSemZxSkUyYlZ4eXBjRDNmZmFBN1dwTFJVX04wcVg4SjZFakwyNy1zVWx5Z0FnZw?oc=5",
-   "date": "2026-10-29",
-   "source": "The Quantum Insider"
-  },
-  {
    "title": "Alice & Bob: 22,593 Qubits Could Break RSA-2048 - PostQuantum.com",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WSjF4dElFMEpvZnVtRTV1OW1qQm1FaGtjS1ZBVkpSbVdOdjZVQlpyTU9WRWJOblBzdzNydWpncHNNNmYwSWFBRmdmenRtWGxDQ3l5c0lUSWZkV3NMUWFUT3hWUTZXSENTODVyTFJMSmJhNGhJMkE?oc=5",
    "date": "2026-10-29",
    "source": "PostQuantum.com"
+  },
+  {
+   "title": "Alice & Bob Estimates 22,593 Qubits to Break RSA-2048 - The Quantum Insider",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdC1TUlgzWGlLbHQwQXAwUU9FMWRValB5S2MxMWRHRWZUcmplcEZlYkJwOVRuZ0dHVXhNRVR1TVp6aFgxa2JoRlJUWlBSTlJjSEVuVS1peElSemZxSkUyYlZ4eXBjRDNmZmFBN1dwTFJVX04wcVg4SjZFakwyNy1zVWx5Z0FnZw?oc=5",
+   "date": "2026-10-29",
+   "source": "The Quantum Insider"
   },
   {
    "title": "Alice & Bob Reports Lower Quantum Resource Estimates for Breaking RSA-2048 - HPCwire",
@@ -346,12 +376,6 @@
    "source": "Quantum Computing Report"
   },
   {
-   "title": "Bitcoin's Post-Quantum Solutions - Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oMzZSYnBDemFrNnAxUF94WlRvZkxYNnVqZVNlSDlwdDJQUlhHcjlkTUY1UDI3TEdTNFlrYS1WSWVXVVN0RXB1Uk9kaTlzc2d1eV9FNXd6U2lSMl9zLW5BbTNKU3V4Tnh5dWlmSGFZcVNhU2RYV2VBcG1hbw?oc=5",
-   "date": "2026-10-15",
-   "source": "Seeking Alpha"
-  },
-  {
    "title": "Working Together on Bitcoin’s Post-Quantum Readiness - Coinbase",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUUtjY3pOQ1hOS2FNc3pIRjJHOEw2VTJEODNFRmQ3emFuV0I1R0FmMlZLNGlSazRtRVVIWm13anI1Mm9pY0o3N2FiVzNxNW9tSWtVOFhoSWVfMXl3cXNldmdlcGs4RUVjaW1nNXhkenlSOE5UNm0wYnZXck5BXzVGUnhB?oc=5",
    "date": "2026-10-13",
@@ -370,10 +394,28 @@
    "source": "The Block"
   },
   {
+   "title": "Inside Coinbase’s $250 Billion Playbook for Post-Quantum Bitcoin Custody - Decrypt",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Mdmdha25mRzRaQV9Tc2NXalRvVFNsVHVNSVlsdXJCcEpBMTltbXlyMWRfSW93dW16czRQX0VOUU1maTFwcjRGcGwtblJBQmhFQUMtRUM0WVR6UVctOUhoN0N2dDVpLXAxaVV3bVZLNGZDZFgwZ3NIa0x3Uno?oc=5",
+   "date": "2026-09-22",
+   "source": "Decrypt"
+  },
+  {
    "title": "RSA-896 Cracked with Claude AI, Second Factoring Record in Sixteen Days - Tech Times",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbWFfMGZUZDJaUzBpdWd1SVBoSE9tMU4wZF92QWVCYV83a25ldXJOU2gzdGM0emo3aGc5VllQLXJVczZZQmJhXzNvY3hKeC1pZmdBc0xxZm9zd01UTGU2SFk4Y2owdDF1SUN0RDFWai1wZk5VVXFPQ0ZxdzdSTTd4TnBHRFlCVkdkallsREwxMlVGSEhXd1dJa0R0TEl5WVNjSllsVG4yZVNZdG9reEFIekdpY3ZtbmtF?oc=5",
    "date": "2026-09-20",
    "source": "Tech Times"
+  },
+  {
+   "title": "Bitcoin Quantum Risk: 7M BTC Exposed, BIP-360 Still Just a Proposal [2026] - shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54dGduNncyNUdqMklVS1ZKVy0wM2RreC1IWkVQYlpiTUdzSVFqVGw3b3psYnM1N3IyR3BNZ21TVFR2c2lDYWd1SXI1QV9lTjJsX3AwdG54WmozMXFFZWlxZ2lsNGZSQQ?oc=5",
+   "date": "2026-09-20",
+   "source": "shattered.io"
+  },
+  {
+   "title": "Qubit Yield Is Missing From Headline CRQC Estimates - PostQuantum.com",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXcWowX3NiT2ptNWxrMDhxbW0wdnNhLW93VHdUSVpXUTJ5ZmRnSFFiaUo5cHl1Mkc3N2JGWVVONzhEQ0FNOVd0RW83Q1VoeXNqSmoyMFAyLTVIa3F2N1B4Z01xc3o4ekpjZWxLT2ZYcWI5SENFUGlxbQ?oc=5",
+   "date": "2026-09-18",
+   "source": "PostQuantum.com"
   },
   {
    "title": "Quantum Computing Update: Post-Quantum Crypto Emerges as Federal Efforts Accelerate - Holland & Knight",
@@ -430,34 +472,10 @@
    "source": "Quantum Zeitgeist"
   },
   {
-   "title": "Improved Research and Roadmaps For Quantum to Crack Main Internet Security RSA-2048 - NextBigFuture.com",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdGM2d0cwRDRHNHRXNkRQU1RJNmJNLWFDVnFncGx1U240Zldiem5qakthQTQzdkF2VGE5UGhyeGVOQkNnRUdVdjE2TzhvSklaYjd5VGl0OWhUNmZteEtLSW1FU2Q3QXhmYXl2dEhHUjVOOUNEVTBkckJQMjdYTlNWU0dOeklkdHpDQW4wSXlzSnQxMzdSVlN2Nmp6Yi1MNTNWZmpyWlota19yUDNlTjNwdjhWb1lVVVJUeXBNN0tQcF9ZQ2JY?oc=5",
-   "date": "2026-07-10",
-   "source": "NextBigFuture.com"
-  },
-  {
    "title": "Crypto firms prepare defenses as quantum threat to encryption draws nearer - Reuters",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQnZuN29MZHJtVi1IMFQ0b3Q0cGtJMFdVVHpVZ0M0U2d4OEdGSDg1VWg1YWtmMWFkMVdsNnJPMHhSZEQ5Rkp0bkNadVRVaWc1SlBTVmJINWk0SHptNlpuREVZcEV6TFZRYVNSclRiQ252c2NpdFk4SjBkbDR1ODJNbHlIWUVnaVNiWkFrcUJic0xoSTJpMUdpQU1UTXpUNzdwTndRSE5mb3lad21xUUJvYzdwSVRZa1I4OXFyLTRR?oc=5",
    "date": "2026-07-08",
    "source": "Reuters"
-  },
-  {
-   "title": "Trump sets post-quantum crypto deadlines, launches broader federal quantum initiative - csoonline.com",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeEtDQnpLTl9kOGJ1ZGlBSXZVU3Y4NFlBSXozb0t4Q3ZMMzgweVI2ZHZKX2NJSXBndWpjZmRZNUdlMHlsZWlWOFZWVDZaN0FRXzdfdU8wN3JOc3ZkRTlCdHJiV1VhQ0VkWnlibHhFR1J4WFhqV1FBaE95VlNYeUNzbmxPX2dhZWR5eWtkTWR3VGEwOU9PTFdCSk01QU54R1lScmd4c19YeG9DeWxwakVKRVhfcU1DbUMxWjNKc0Y0ZU1ZVFgtQk9OdGUzYw?oc=5",
-   "date": "2026-06-23",
-   "source": "csoonline.com"
-  },
-  {
-   "title": "Bitcoin is going quantum-proof. Inside BIP-360 and the migration - Crypto News",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb0F4UGdqd2U2SlRxSXVzOGcxelFsYXlBS2hNRkNfdFNjX3JoZkxXVE9xemZXLTBpSXdWbG9rQ3p3Vm96SEVGVnoxWHczWXFtWVpoTHRXRW5RdU5leDFBTjZPaVRCYXk3RFBjbzhJT2pJZTFrZ3QxRGdpdURDYXBYMG8wdzJNY1NXWHRhUw?oc=5",
-   "date": "2026-06-08",
-   "source": "Crypto News"
-  },
-  {
-   "title": "XRP News: Ripple’s New Quantum-Resistant Roadmap Puts XRPL Ahead of Bitcoin and Ethereum - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd0Y1TTR4LUM3bGF3a2FidmZONWhhMk9BYlRBUW9HRHlHRGl4RF80NHJOTVo3enlaTzJoMmtpVnJVR0E0TDcxZzhZTThQWVc5Vk5GNWdESF9HM0U2RTdMSXRDR0pJME5tSktieGp5X1laaHRlRk1IVWtKTzF0RkdLOXBOeTV4TWJNb0oweXU4ZHRMbS1hMmZYdlVtLU44cXc?oc=5",
-   "date": "2026-04-21",
-   "source": "Yahoo Finance"
   },
   {
    "title": "Bitcoin Developers Propose Bitcoin Quantum Migration Plan That Would Freeze Legacy Coins - Bitcoin Magazine",
@@ -475,18 +493,6 @@
    "title": "Architecture Matters as Much as the Algorithm: Q-CTRL's Heterogeneous Quantum Computer Design Cuts RSA-2048 to 190k-381k Qubits - PostQuantum.com",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOX0JrVVVaRDRfaHkzNEJtVExuRmlyRWJEaGFROXg4QTRPdzZSazliWlJ3Q2ZHZ2hkZFlWN2x2Zmhha0p3RF9VQ0E0NXFOVTFNUS1jdlUzT3RmcG04eXVPeGlyWXpnWUtpREpoLUNHclhFTU5PQnVJTGI1UDV1ZGtjTHFn?oc=5",
    "date": "2026-04-09",
-   "source": "PostQuantum.com"
-  },
-  {
-   "title": "Bitcoin's $1.3 trillion security race: Key initiatives aimed at quantum-proofing the world's largest blockchain - CoinDesk",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZlFiOHNEUGltNGZmbW5GazJteHZLUWR0Um9QRnZZcEFvTFlFVWVPNkRWR2Rhd3ZoV2NCSGZONk5mM2pKVDBfQTYzcFRFWFFTU01xSHpqM00weXZTZXpKSnNYNWhFYjNyN1BuVzF0a1NRT2UycjVRX2ZNZUVId21FOWppQjFEbUtFUk5fUzBuY2k2Nnd6bzZ4YWJVZVVXZFR4TGtqcy1KQWdkSE5oejVkd1BzcWpra1Nqa181YVVBR2t1RkxrQzdwOHhEWGY2ay1YRDRMTHIzcGhJczYzY0U4YVJGYl82d04z?oc=5",
-   "date": "2026-04-04",
-   "source": "CoinDesk"
-  },
-  {
-   "title": "What It Will Actually Cost to Break RSA-2048: Energy, Hardware, People, and the Bill Nobody's Talking About - PostQuantum.com",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPemNUbWIwXzJiekhOZGp4TFFHdzI3WnRwY0lZMU5Tall0RmhGRzduSVRFVVZfdzR3aDlzdWVNSURJQ0p1WVVENEhBcDdiRDZXQ0pwSFZoZDJvMlplcnpsdW1mR1psNWFLejRtMzdhZUJJVzBBNE1Bc0hDcnA0X2F5Q21B?oc=5",
-   "date": "2026-04-03",
    "source": "PostQuantum.com"
   },
   {
@@ -508,12 +514,6 @@
    "source": "CoinDesk"
   },
   {
-   "title": "Top Quantum Cryptographic Companies in 2026 - The Quantum Insider",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMVp6dk82V09MY1czRkM3bFoxd2k4NVYyV2dzVENvSFJyUWFYSEk3OGhma0JqWkhFREQ5aVRoU3FmZkUyUFRwTDBBMUk3SjZoODZYRDNzdVlwRVhuaDVGSF8tNUFrb3IxSlFGZHlHcjdJcUpFU1N0QXhrMVBvcFRSbk9OT2pHRHNwbnRRb0RNbWhraVZCTU4yckxwN3llN2x5eEMxNEZVaWtGY25XcXRQZA?oc=5",
-   "date": "2026-03-25",
-   "source": "The Quantum Insider"
-  },
-  {
    "title": "BTQ Technologies Deploys BIP 360 on Bitcoin Quantum Testnet v0.3.0 - Quantum Computing Report",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNE9kRU1pRVJPMm1veFRHZ25qbXBwNWxidURYZ1IxRXZzazBfOXcxUjZHeEFmRkgyc0t5TGp0dTJvQ1JHd0ZnYWZZd2RXZUZCbUtEcGxsQURQQU5lODFiVnByRDZseWxaT0J2dWhyYnN6TjRpaVJfenBEYmxzVlU1TWVjQWdzekRwcWZfWVk4MkZ5Z0VMV3lSN09xYW5iSkRjX2dDeNIBqgFBVV95cUxQWnJsNFlJMkJaV09NbjJ0TS1ScXpWQUVGTEREZnZkaldfRWxiTGVLQk1lNW9UXzFoUl9scGlmVEl0ZXprZUh6MXJUNkhVZGV0SC1KVXpudjRzQjR0MDNKMzlVa2lWbkZXOGNDWERjNVY3aHA4dzhWZ1hTb2NndWF4aHRURm1RUjczOVA3akFESFIzRDVjTVhrWmxMX0JWNWZCWU40NGU0V0ZWZw?oc=5",
    "date": "2026-03-21",
@@ -526,6 +526,12 @@
    "source": "The Quantum Insider"
   },
   {
+   "title": "BTQ Technologies Deploys Quantum-Resistant Bitcoin Proposal - Quantum Zeitgeist",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQXdQNkI3Tk1NVUs5Y0N3NFBEemdwVEwtUVIyWGVXUDJBaFVuUktocUtfTFdLa3RWYlM4QlN4eG8ySzRMUk1UYmtLc2c2TUR2VjJra2c4WmYyYW5uNFhpM25mdTNPNEExbW92a0plWkJJR1JYV0R6QmhFb0t0dzU5SWxUTTlIQQ?oc=5",
+   "date": "2026-03-20",
+   "source": "Quantum Zeitgeist"
+  },
+  {
    "title": "Bitcoin Is Rising to the Challenge of Quantum Readiness - Galaxy",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96VnNhOXdWTXpWdEM2emVzYllzQ2RkVlUyXzVVYl9JbEJobFRXc2JfcGdhOFlLTlFYWmVCbWs5cHpKbnhOQmtzb0x3WE1BcHp2M0d2MWEwME02dkwxbkFkeXBBNTc5aThJMUNScEY3Zm5jZ0VmUUFHSFNGVQ?oc=5",
    "date": "2026-03-19",
@@ -536,12 +542,6 @@
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfOV9LWlBrWlFzNVh1M3hIaGRobl9od1JQMW15OWU0c0MyYlFJRGtzSmFjLUJIWFFtNXlpN2RJQVRBRy02STFaMk5xYzZsWGJPSFBYOUhPMTFzUGQtOC03Tk5pcVk5Ym1kb05wVDNPRndEUnhf?oc=5",
    "date": "2026-03-19",
    "source": "Bitcoin Magazine"
-  },
-  {
-   "title": "Shor, QLDPC Codes, and the Compression of RSA-2048 Resource Estimates (Part II) - Quantum Computing Report",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQlA4cllKX0JhTUZwYU9veUpXaVdwRTlYT2kxYjhFcGFwaWJaMl9lZnkxSEYzVU53SUIzMkZTdlQyUlZ4UXBQLXNkNURwSF9IRDVlWTFhVm9BZEllSmt6ZXNiZWV3VWlHNkVaazZaRllYSmpTZkxtdG5JU2ZweDB4bm8tdkhCU0dWZkRKWC1KWk5YQ1NwdWZyUE9DVkZHd2R3d1NNQWV2UXl2dnZWcm1FdNIBtgFBVV95cUxPNHlhZ21uWWxUZm90LWc1Qkg1ajk4WkZqUFc3VFZPTnJ3M3d2NnFtRW9nNFJoaWlnUWozeTdIX0JzempsVGhOczFBRXVXeXBOaVRRSWNvczV6VVRtVFp1ZVI5YUxObmUxQUJrVG5iekI0ZHRnOEZhMEJYV1V6SmZQdWRROFJ2cUpfUHhzY0RCZEEyekNkTy1qNWgwSmhtZnRrSWRnTGhkQThOXzVzLWNIWEVWc3FkUQ?oc=5",
-   "date": "2026-03-13",
-   "source": "Quantum Computing Report"
   }
  ],
  "errors": [],
