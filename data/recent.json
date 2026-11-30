@@ -1,6 +1,72 @@
 {
- "fetched": "2026-11-23T18:45:01+00:00",
+ "fetched": "2026-11-30T19:44:18+00:00",
  "arxiv": [
+  {
+   "title": "On the Distribution of Prime Factors of $\\lfloor αn^2 \\rfloor$",
+   "url": "http://arxiv.org/abs/2611.34913v1",
+   "date": "2026-11-25",
+   "authors": "Cati Alexandru, Johannes Borgwardt, Benjamin Faltin, and others"
+  },
+  {
+   "title": "Deterministic integer factorization from abundance decisions",
+   "url": "http://arxiv.org/abs/2611.34242v1",
+   "date": "2026-11-25",
+   "authors": "Joseph M. Shunia"
+  },
+  {
+   "title": "Evaluating Post-Quantum and Hybrid Signatures for Blockchains: Performance, Storage and Ledger Growth",
+   "url": "http://arxiv.org/abs/2611.34229v1",
+   "date": "2026-11-25",
+   "authors": "Anthony Mikhaiel, Essam Ghadafi"
+  },
+  {
+   "title": "Structure-factor witnesses of thermal entanglement: exact optimal covariance criteria for the XY chain",
+   "url": "http://arxiv.org/abs/2611.33284v1",
+   "date": "2026-11-24",
+   "authors": "Julia Mathé, Ayaka Usui, Otfried Gühne, and others"
+  },
+  {
+   "title": "Theory-Informed Quantum Error Mitigation for Shor Order Finding with Fourier Neural Operators",
+   "url": "http://arxiv.org/abs/2611.32923v1",
+   "date": "2026-11-24",
+   "authors": "Stefano Markidis, Qingxin Yang, Erik Åsgrim, and others"
+  },
+  {
+   "title": "APQKE-DR: Entropy-Failure Analysis of a Post-Quantum-Initialized Ratcheted Channel",
+   "url": "http://arxiv.org/abs/2611.32024v1",
+   "date": "2026-11-24",
+   "authors": "Muhammad Asfand Hafeez, Zain Ul Abideen, Amna Zafar, and others"
+  },
+  {
+   "title": "How Small Can a Single Shor Run Be? Limits and Constructions for secp256k1",
+   "url": "http://arxiv.org/abs/2611.31585v1",
+   "date": "2026-11-23",
+   "authors": "Yicheng Guang, Yuliang Xiong, Yueqi Chen, and others"
+  },
+  {
+   "title": "Symbolic Proof Compression and Fractal Universality: A Conditional Non-Constructive Refutation of the Riemann Hypothesis",
+   "url": "http://arxiv.org/abs/2611.31469v1",
+   "date": "2026-11-23",
+   "authors": "Andreas Martin Lisewski"
+  },
+  {
+   "title": "Reducing RSA-2048 Factoring Resources Below One Billion Toffolis via LLM-Driven Verifiable Quantum Compilation",
+   "url": "http://arxiv.org/abs/2611.31158v1",
+   "date": "2026-11-23",
+   "authors": "Xiaodi Li, Yuqing Wang, Xue Chen, and others"
+  },
+  {
+   "title": "WEPWAWET-CORE: A Hardware-Resident ML-DSA Architecture with Fabric-Generated, Fabric-Sealed Keys for Post-Quantum Avionics",
+   "url": "http://arxiv.org/abs/2611.30396v1",
+   "date": "2026-11-23",
+   "authors": "Mohamed El-Hadedy, Wen-Mei Hwu"
+  },
+  {
+   "title": "The Riemann Hypothesis for L-Functions of Linearly Constrained Kloosterman Families: Frobenius Polynomials and Intersection Cohomology",
+   "url": "http://arxiv.org/abs/2611.30138v1",
+   "date": "2026-11-23",
+   "authors": "Hamed Ebadi"
+  },
   {
    "title": "Metadata-Private Voice Communication over Tor using Post-Quantum Key Encapsulation",
    "url": "http://arxiv.org/abs/2611.27909v1",
@@ -26,14 +92,14 @@
    "authors": "Zixuan Wang, Zheng Tianyu, Yuan Lu, and others"
   },
   {
-   "title": "The Riemann Hypothesis and Prime Numbers",
-   "url": "http://arxiv.org/abs/2611.25753v1",
+   "title": "The Riemann Hypothesis and Prime Numbers -- A simple Introduction",
+   "url": "http://arxiv.org/abs/2611.25753v2",
    "date": "2026-11-19",
    "authors": "Stephan Rosebrock"
   },
   {
-   "title": "Correctable Enrollment and One-Transaction Seed Proofs for Ethereum's Post-Quantum Transition",
-   "url": "http://arxiv.org/abs/2611.25663v1",
+   "title": "Correctable Enrollment and One-Transaction Seed Proofs for Ethereum's Post-Quantum Migration",
+   "url": "http://arxiv.org/abs/2611.25663v2",
    "date": "2026-11-19",
    "authors": "Xin Jin, Maximillian Liao, Handong Chen, and others"
   },
@@ -114,434 +180,368 @@
    "url": "http://arxiv.org/abs/2611.15859v1",
    "date": "2026-11-11",
    "authors": "Nisarga Paul, Thomas Schuster, Jason Alicea"
-  },
-  {
-   "title": "What You See Is (Not) What You Got: The Human Factor in PDF Signature Verification",
-   "url": "http://arxiv.org/abs/2611.15472v1",
-   "date": "2026-11-11",
-   "authors": "Jakob Heher, Emanuel Pichler, Stefan More"
-  },
-  {
-   "title": "The Quantum Euclid Algorithm and its Application to Factoring",
-   "url": "http://arxiv.org/abs/2611.15387v1",
-   "date": "2026-11-11",
-   "authors": "Asma Al-Qasimi, Daniel F. V. James"
-  },
-  {
-   "title": "Dephasing-Induced Melting of Crystalline Spectral Form Factors",
-   "url": "http://arxiv.org/abs/2611.12888v1",
-   "date": "2026-11-09",
-   "authors": "Preethi Gopalakrishnan, Adolfo del Campo"
-  },
-  {
-   "title": "Brief introduction to post-quantum cryptography in industrial applications",
-   "url": "http://arxiv.org/abs/2611.12479v2",
-   "date": "2026-11-09",
-   "authors": "Mateusz Żarski, Jarosław Miszczak, Ilias Cherkaoui, and others"
-  },
-  {
-   "title": "A reachability criterion for spectrally factorable SPDC in coupled waveguides without periodic poling",
-   "url": "http://arxiv.org/abs/2611.11086v1",
-   "date": "2026-11-08",
-   "authors": "Qiang Sun, Ke Wang, Andrew D. Greentree"
-  },
-  {
-   "title": "PQC-Corpus: A Dataset of Linked Development Histories for Post-Quantum Cryptography",
-   "url": "http://arxiv.org/abs/2611.10966v1",
-   "date": "2026-11-07",
-   "authors": "Souhardya Saha Dip, Moshood A. Fakorede, Umar Farooq"
-  },
-  {
-   "title": "A quantitative two-interval criterion for the Riemann hypothesis",
-   "url": "http://arxiv.org/abs/2611.10726v1",
-   "date": "2026-11-07",
-   "authors": "Payam Danesh"
-  },
-  {
-   "title": "QUASI: Post-Quantum Quorum Attestation of Pre-Validated Statements",
-   "url": "http://arxiv.org/abs/2611.10403v2",
-   "date": "2026-11-07",
-   "authors": "Maksym Ioffe, Dahlia Malkhi"
-  },
-  {
-   "title": "Empirical Assessment of Post-Quantum Cryptography Adoption Status in TLS",
-   "url": "http://arxiv.org/abs/2611.09707v1",
-   "date": "2026-11-06",
-   "authors": "Md Ariful Haque, Sander Vinberg, Ben Edwards, and others"
-  },
-  {
-   "title": "Empirical Study of Post-Quantum Cryptography Adoption Status in SSH Infrastructure",
-   "url": "http://arxiv.org/abs/2611.09703v1",
-   "date": "2026-11-06",
-   "authors": "Md Ariful Haque, Sander Vinberg, Ben Edwards, and others"
-  },
-  {
-   "title": "Shared Lookups and Lazy Residues: Fewer Toffoli Gates for Factoring RSA-2048",
-   "url": "http://arxiv.org/abs/2611.08907v1",
-   "date": "2026-11-06",
-   "authors": "Monit Sharma, Hoong Chuin Lau"
   }
  ],
  "news": [
   {
-   "title": "Bitcoin faces quantum security risks beyond its network - grafa.com",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdGVXTGRJTUhOWF8ybHFUeTg5cm9MM1gwT3VOSXpnVmZ5UmdiQ0VmWDRKX3UzZDlZdFhkdjN2MU1JM2FOY3NJN3dab2JiLWJnS3FvUnNHd19zNWEyZ2JwMi13NE5FbjNqZUp4MDJHc21pU3g4Z3hRM2dUS0tZSzB5US12YWl0dkdrTHQ0S2JqaWZ6c05XMXVyNEpiYVZibkc2RHNtMVhYLWVsMktydWJxNHNkQ3h0RV9KczIw?oc=5",
-   "date": "2026-11-23",
-   "source": "grafa.com"
+   "title": "What if AI just broke the internet’s security? Musk comment sparks RSA-2048 fear - Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQamZNbmNkUXEzdDJRYldmVFQ0QUFpSWphM05mVmNZVWF4WGtpS3o1WmM3WUdEa29KSi1pQjRxTWVNS2VDZndlczJKR20zT0M3cUdvNXM1eGk2dXZKNDNqRnV2TUdaTkRMdGZ1MGpEQVNBZkpNVGNhQlVlRjVnSXNreVFQa1pQVmhrOEkyeld1VTZJaTVCbmF1NG4tYm9JQWwxR1ZRRzBtS0gxYTF4cENiM0JWZ1NsSkl0Y1ZCdzdyYzZtbi1kRjFxclRNdXFsdU0?oc=5",
+   "date": "2026-11-30",
+   "source": "Investing.com"
   },
   {
-   "title": "Bitcoin’s quantum threat goes beyond code to custodians, bridges, and 6 million coins - CoinDesk",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMnlBOW1KaWlxWXhWTGUzUWg2LTZiT2lRcU1rM3dFSDVTWVpDdGRLejd6dkhaN1pNY3picUtMUFdpTEhmWnRMZWtDbXpraHcxbi10eHRxdFhGYnhKWGd4bkNOZWNfbnA1WEc4ZXJyLUYwRnQ5NzhIc3Z4TFdsaEhLc09rN0FzODdEQWJseXp1c2pnaU5aQkh6c3liMmt1dTBQcXpqRU9wZzYzMU9fZXRIcDlUcnpFUEdINDJQRERmNVhQZVI0RWhXaA?oc=5",
-   "date": "2026-11-22",
-   "source": "CoinDesk"
+   "title": "German cybersecurity agency examines claim RSA-2048 encryption was cracked - SRN News",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYl81XzgxdDc1dEFpdDQ0MXFIclMwTnU2U1JIZFhXNlN4R3BkeTRJSHBNZWJ2VEpMVVd1SjUwN1Y1MWl4RG1xYmtPTzNJNVFoOExGODFTa2czb2Jrbkw5Q1pLVTV2ZzZ4NTRVZ3FLQlpXYzdTakJpSml4U0NWY2RBUWVqbDFVbTkzSjdpdWNfM0tYd0x6bFh1bFBKYw?oc=5",
+   "date": "2026-11-30",
+   "source": "SRN News"
   },
   {
-   "title": "Why Bitcoin’s quantum security upgrade may take years - Crypto News",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uU1lmUUNBTFVpbFBXQlZMTDlkWVJzZjh2Vl9hRWlJbmJuMnpsc2lYbmhwdFJrMk5sUldQTXFGdFBQdHNjUnhWajhlWEZ5V1NBZVlVbkphT1ViZWpPajVGeFJENkxqYTZVSDhIeDk2WHV6bG43clhteWRmbmMtZw?oc=5",
-   "date": "2026-11-22",
-   "source": "Crypto News"
+   "title": "Musk Repeats Unverified Claim That AI Cracked RSA-2048 - Bitcoin Foundation",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcHJwQnd3SlA1MkIxMWxzUGFuM3p0aWVHUEt4a3d3VUZ6UTl5X2Q4RUJKc3Zza2hiUHhFX1dvdUxGRjdKSmpHYTM5Wi1adjZzZWdZYmd5NGpQSlFfaDU3OGdReW1CSUkwWWdvN2pHUk5HSmQ2aThFTjZQWU9jY3JkZ2pHUnN2TDQtR0w2a21uQUdscmtUWUE5ZQ?oc=5",
+   "date": "2026-11-30",
+   "source": "Bitcoin Foundation"
   },
   {
-   "title": "Bitcoin's Quantum Fix Hits a Harder Problem: Moving 7 Million Coins - BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tTEFic2dXY192M3ZNZlN2WUlqdklnNDgwLTJuZmxmZ0wxTXNwSXZ5NEUycXl1SzdZa0I4QjI1VGRnNGhXa3BRZk02Z0U2VFpIRzlXLUt5dWVQYWpvNDFhSWJEaVA5UGdTOFJHOEJHWlFlU3NHSHc?oc=5",
-   "date": "2026-11-22",
+   "title": "Musk's RSA-2048 Crack Chatter Was Off Target: Anthropic Paper Points to Lattice Math, Not Web Encryption - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yMFBUNjEwdEN5RU4xamFrVFlnREFYTDZ1MG9Ld3RjSDJYYTd4RjVGdkNpYnhDRXd1SnhvMV9GS3M2Z1RLSXRRMVh1bVFaQVhvZVlSVEdleVU4RGhxaDFsLXozOEtmU1FoSFBlNWs2dlI3ZHM4U0E?oc=5",
+   "date": "2026-11-30",
    "source": "BigGo Finance"
   },
   {
-   "title": "Bitcoin faces a quantum security challenge with roughly 6 million coins exposed - TradingView",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYi04aDU5UG9YclFoVWtPTGNkWW1TLURrLU1WcjJPVEk4WXBQcUlxSEFob3lZNm9OdEtBdmRtN0FOMllzalhFM1Y5Q0tVbUdRblBrSS1nR3lGdWQ3dEVLWTBvYXdheTZMUjJaWE8wZU40S09ZNmNFa3p6eGh4S2FVZ0t4MGFCTFpuNk4zQTBOQlA0YlgwUjhFeTdleXREbE8zRlhJbVEwYUNvdUoxNWEwMFNCOXNjR2F2ejlrV3p4RnNoYVoySUlYYjhaUE5Ncjdfd2pWM09uTGNObjJZ?oc=5",
-   "date": "2026-11-22",
-   "source": "TradingView"
+   "title": "Germany Probes Claims AI Cracked RSA-2048 Encryption That Helps Secure Banks, Websites and Online Communications - Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5SenJtc1V6b3lyY3EtM29zdGR4RzNhdmowc1kzLUhhNnVmQk84a2U3Y0duaU90WmxJNUJj?oc=5",
+   "date": "2026-11-30",
+   "source": "Howl.Link"
   },
   {
-   "title": "Bitcoin faces quantum security risks with milli... - Pluang",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMDdtNDFacVRHS0d3Mm54U01pNWFUaTRlejBfcHBlbDQwSDczaW42dWE3Y1Zld3E4NzBxNzFISlFrYVdkN3FuU2gzX1lEcW5kZ2xLaU9Id0tWSTFmcmQ4TnJIRjJJWGs0UUY1U2JydF83TjFQLXBidWVpQnhWckFxWTBVdFNSMEZ1QTlhLUZaNEg?oc=5",
-   "date": "2026-11-22",
-   "source": "Pluang"
+   "title": "AI Lab Allegedly Breaking RSA-2048 Leads All Topics of Interest! - Santiment",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZDZ3YTkwMlRrRTBrbGpOdTRXMlE0SEl4S3Y0aUZrdmtHSkYxdXQ2UmlfbXd1cXBuLVp0V0xyRlFQUVBrXy0tWmdHMjdBdWtHVHVfRVRZYXRIRVhtbUxQeTZSWThXY3RpTjd4d3htUGU2WDNseHh2amcxNWVZYXV0VWVxZktoTmI4TmRoQmxONHJ0MDJnOEVQX01vSVF3RmxFcERoRklBUEExbGhPVFE?oc=5",
+   "date": "2026-11-30",
+   "source": "Santiment"
   },
   {
-   "title": "Bitcoin Faces Quantum Migration Challenge - Wisevoter",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVm90bkk5cWtlQUhNb1FUd1JDaFRSZXgyUUY2VmxyQlJBbzFJdzVlY05pQUg3UVJBSHhyekxyZjRlUTkyQl9hdUhNeWxNUG9LSzJJUUJHYm41R0VGRk1INERZc2dpeFlDU25GVW1CUXZteVpka1FXX2E1SE5rczluYlhmRkE4aVpKYlpHWlFoX24?oc=5",
-   "date": "2026-11-22",
-   "source": "Wisevoter"
+   "title": "Elon Musk Claims He’s Heard a Frontier AI Lab May Have Broken RSA-2048 Security - Gadget Review",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc1BuSUppWXN6WXl5OVhzS2VOaGtmUjlRS1lhZUV3ck8tM3dOY0FYY1l6WFZTY0R4QWpQVjY5dmpsSmRpRFZ1U1FkYmRnc1hTRnVGNGdEX2pqMWcwVGxpeEVCYl82LVhBT0g5ZXBGb3hMWDV5NW5oZTRzNTkwTzNxTUZlUFlOczB3elQ5YTFWRXJraGdTNHNkd2t0SHd0STFmSW0zeG1FSm1oVUE?oc=5",
+   "date": "2026-11-30",
+   "source": "Gadget Review"
   },
   {
-   "title": "Q-Day: RSA-2048 vs ECC-256 vs AES-256 Qubits Compared - shattered.io",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NM25xeHFzdUtjTHYxSEpyNHFBTjMwdk94Y1FVWjNPRjNlS3ZqQ3N4TUNHWF9DY182RnhmVW1GcTBlQ1FIaWNQSGFfNG1VZEFfNjBfVFNPeENRdi1iVkxXX3RVc1dhV3JPRlBHR2cxUXlfb3F2QzNzM29iTVpnT3M?oc=5",
-   "date": "2026-11-21",
-   "source": "shattered.io"
-  },
-  {
-   "title": "Quantum-Proofing Crypto Could Come at a Staggering Cost - CryptoPotato",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSmxsT0FuVHdzZ285b0kyYnIzRV9WYjM1bklCQkdfWXZDTkdVU1pqY1ZpSWkxalJtTEZ4WmxreHdGOVB1MzZDTkUyWk5XMTB5bjZwMVVMOGprVG5feVJUN0tTWjdPc05hdWdIdnZtRWZ5dGl4Ry1MTE41REZGWmM5ME9wcHZBeDVr?oc=5",
-   "date": "2026-11-21",
-   "source": "CryptoPotato"
-  },
-  {
-   "title": "Bitcoin: Blockstream publishes 131 pages to counter the quantum threat - Cointribune",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNkdPdjYzbGd1RUx5Q01BOXdUSi1fZjY1TzZlRHY0c1RKcHA0TTZ4Z1h5T2NxWU9IU2dudWxpaXVrR1I2VXFjSEk4a0VCRDJwNnh1U3dLQXRkUXM5YWRTSkFpcnlQN2wzcHVlb2NiVTdxSU5aVVFuNlItM0llSm1sbGVWQVBXN0x2MzkyUlNxSWZqOEVWeTZMbzM3LWxfQVlVNVE?oc=5",
-   "date": "2026-11-21",
+   "title": "Elon Musk Revives Rumors of AI Breaking RSA-2048 - Cointribune",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMHZKZ0gtT0w1dTZPOFJFU2NfbU5JZGExVTJxbjBBbDdNNkIySVl0aG1ROXFpRmtDQTBGVEJoVGVza0hZV09JeUFqalRfWFJ3NG1LSzRYV3dKRksyT2pmaWUwc24wRDYtbUV0OXBzU1pKVjhDNkMtY0dEVnFncnFiR2R1Y3VfaE0?oc=5",
+   "date": "2026-11-30",
    "source": "Cointribune"
   },
   {
-   "title": "IOSCO warns quantum-resistant crypto migration may be harder on blockchains, urges quick preparation - 디지털투데이",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaVJDdG5hbUtIcUtONWNlcGpKNFp1d0Fzemlmcm1ZbVg2NE9wUzJfYmR1OU52Zml5SEJMNGRFZVh2a2xLcDZZZlBKeUZJVGM0bGRvRUdmdTZIcUhiNkpOWUxXMWdxRktBYjFRMXNYVGwwQUQ5YVlnUkJ6S0pmY19EUEpLQmUzdTgzYlppWEg1Q3JkcXFfN2hrNUtTNWRrZ1ZxaXdvSVU3dk5mLVBDdnEtaHhhS1VEdnNHbzY2cDlOVFRlM0dHMG5qdGJmZnJaNC1fdXVCMjdja1lJbVpYblE?oc=5",
-   "date": "2026-11-21",
-   "source": "디지털투데이"
+   "title": "Explained: Could AI break RSA-2048, an encryption protecting modern banking - Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOb05wREZYVDdnZ1F6UmN6ZnBWemZKOU1LT2FnN3huZG4yRjBVUlhhbzBKSjU0NVBCVmd3Q25YRkhQS0RTT3haSEdILUU3RUt2UVRqcmpidEJMN0VoTnlLZXR1b1pMeFZmYkNHQ1NqNFY2UnB0YWpBMUV2TFdlZXNmalBhSEZwcHp5UUQxc0twbktmMGFmMWgxUmJrUEdVWnhLT2Y5NGs0d2xDYXJBUVk2RWo0UTBFc2l1MW1qb19fTHRZYXBUQzl2OTdaLS01d2VvOFZOTU5BcXc4OXBxVXhOdTZB0gHnAUFVX3lxTE5ESkdvclRlekNQdGpYWHB6TlhFUzVOWVpPaEJqREsyMDZnenFpMnF5eXEtdDZHbTg1WnQ0LVZpakRmUUpOWW1CdGJUNXgyclBfcFMzcmZzemxkTWo4LUVSNTF2YVNUQ3pWZ2hVSEJEVFZnWTM5MjRMRFBUbzItNHBwVGVReHZRUmhvUmM3WVV0V0djOFUtclUtU2VHX1VGX2JwSDE5Wm5sZ2FEYzhmU3UxeVlUMDJROGJXNjVxWm9IdDFzRVJjVEdrUlhreWdoaXRod3h1NFVfWWZLMGtzWGhWaGxXUlVIZw?oc=5",
+   "date": "2026-11-30",
+   "source": "Business Standard"
   },
   {
-   "title": "Blockstream Publishes SHRINCS Post-Quantum Bitcoin Analysis - Wisevoter",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNWtSTURNdEFvbWlBdC1BaUotb3ZNUXNUX2dSZl9PdGJtSDBTOGY4dm1SczlzdWxVLTZGVlZPcWZTZFFyT0RGVnR3dTlHbUtLRHhJYktPMFJUWDVTX3JILTBSVUgyUzRwS3hNX0tBYUlycW1oQjBHZHhaYlFiMGdTV1RoUzVKUDdBODFGLW56d2NOdw?oc=5",
-   "date": "2026-11-21",
-   "source": "Wisevoter"
+   "title": "Musk Confirms He’s Heard the Rumor That AI Cracked RSA-2048 - Hacked.com",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZSkEwdGxqTVFLendaQ1hQWUdwTGZRNHc4cDdqS3BzT1FMVjB6ajdsOHRCYm0yU0JZQk81SW1INExmVXllc0Z1dUVaM0xuczdHQlhSTzlsVzIxQ2plMkk5SFpMZU5xQ3JVQVE?oc=5",
+   "date": "2026-11-30",
+   "source": "Hacked.com"
   },
   {
-   "title": "Quantum Is No Longer a 2030 Problem: Why Crypto’s Biggest Security Upgrade Is Already Late - The Crypto Times",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM3l6OGFkWlB3amFwd0VFZGpRVGZBMVRveFdzcXoxWF8zRGo2X1hQU1FNTzlBcnFvVWVwaF9NQmpFcjNHRDVQUkM5cWMzd2RHcndocFF0d2FZNjdOTFFOdmM1cUJhZ3MzbzlDV0YzY2ZtQkRnU3RVX2dtWHpfSDAxcnJ3b1FaZ0dPN3RBdEJ4cEtGaHNnekpUeQ?oc=5",
-   "date": "2026-11-21",
-   "source": "The Crypto Times"
+   "title": "German cybersecurity agency examines claim RSA-2048 encryption was cracked - marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUGVBa2lWaUdseVpoNWRYNk9oOGtIN25TYklKZkx4Tk83Z0g3Rm53a1VJNXcyMTdMc1dNU1lPakd2MkVnTVp0Mkk1X19kNzZ0REE2c29oQlNoS2p4NjBpY1hpVlJNcXZlS2h5QXdkOW1vM2VlQm5Mbmw3a3JWZWpfbGNIaC1RcV9OaXd1U2k0SEpSTHBHV3MzNnJnMWlOUi1QYXBRMXNGUG9FSEdqUWtzcWV1VG5MS2tSdktIa2pnVDhJQWpWWmc?oc=5",
+   "date": "2026-11-30",
+   "source": "marketscreener.com"
   },
   {
-   "title": "Our Estimate for Factoring RSA-2048 with Cat Qubits: Pushing the Frontier Between Size and Speed - Alice & Bob",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUkt5M0h6X082X1RlWDByWnVQOVVEWTZDaDcyaTJKSkZoS3VNNGt5WUR2VG10NFRfZVVVQXhTeFdoNFQ0Q2R4bEZSZmc2QnloXzB2MF9WVTlDYm5KVGdUMzB0WkstUUdnN1I5YUpseExESFRfYVd3MmJLbE11WURWOEFwcnYzX1pVLVRBUFVNQm5JRTYxQ1RGeXQwUnFFWUU1WFQ2TVotbXoyS1RjNEVSWGVPQld0R2RwbDVaSXlCOUw?oc=5",
-   "date": "2026-11-20",
-   "source": "Alice & Bob"
+   "title": "German cybersecurity agency examines claim RSA-2048 encryption was cracked - CNA",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM190VTc3amo2YzlvejZCUTNhNnlMcnN1NzNGSGJfWnI2eTdDNExyUTFvTi15dEJyZ1ZGckgtN0hlalZtX2ZRbFFBZ1hwS1pqSVlDVlVndi1LTF9mLXJjRWF4dVN4ZGh3MG16LVBUVnF2R011S3BwODB4UEduY2g0eEpTT01HNllvWkpQT01UYWh5YnVqR2UtZTRLTkVDWFRoelhxQ1B1VmhqcDhqLUh0YzRoZHJHd3hVNDl6QVRSZ28?oc=5",
+   "date": "2026-11-30",
+   "source": "CNA"
   },
   {
-   "title": "Researchers Publish Security Analysis Of Bitcoin’s Post-Quantum SHRINCS Proposal - Bitcoin Magazine",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MM3A3RzBwLWY0ZWh1cTlaOE0tV295eDFxdzgwT1VEdlhvMVJEQVRiYThOUGJLXzRQa2c0ZlZNLTBxSjZCcUkxVFYwOU50TWRSVG1wVlVPNXVfcmh5SVB2b2diQjl5cEJMSEFlbW00aVZmaEl2cWZfOQ?oc=5",
-   "date": "2026-11-20",
-   "source": "Bitcoin Magazine"
+   "title": "RSA-2048 Break Rumor: What the Evidence Shows - SOCRadar",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLZFpDbWlBS2dnRVREb2pGODlzSFJ0QW95MjVJY1MwZnVzZmR5YVZVZnliZTl4LVBkT2NJajNiLV9PYzFXSnhmSlkydlBYdXk0YWxWVGt2OGNzZWZSV1A4MDhVZmJGT2RSeURtclVkV1g?oc=5",
+   "date": "2026-11-30",
+   "source": "SOCRadar"
   },
   {
-   "title": "Blockstream Proposes SHRINCS BIP for Post-Quantum Bitcoin Security - KuCoin",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdG53NU1TTU5CYmR6UVVBYmp3c1BCUXFETEdNS256YUZPSHp6SW5qdUNpWEI5QlJ2M0QxaGFuRFZ5ZWQ1RF9MdEhQeUYydXk4aDRfNFVITU5MZUw0c3N3SFp2VFNUNDFRSzZqdFlnRGJKQ1g5WXp5NFdPQldOVlR1MmR0dkZQWWJnaGxFOUdjSlJlbVRUaGZnWWxyOVo3TDZQSFE?oc=5",
-   "date": "2026-11-20",
+   "title": "Elon Musk said he heard about a possible crack in RSA-2048 by one of the AI ​​labs. This algorithm protects banking transactions and user data on the Internet - dev.ua",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LOTdJQVlXdXVFNmxuUHNDM3AtU2lZQVljc3dxMTlIUHhGa1o4SmJmOTZGY1BPUTdpc1BXSy02V3FpbVNmQl9RLTIzVjMzejR4RE5pUg?oc=5",
+   "date": "2026-11-30",
+   "source": "dev.ua"
+  },
+  {
+   "title": "German cybersecurity agency examines claim RSA-2048 encryption was cracked - The Straits Times",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQekhHZGJaRU5iQ3NocEN3MDFqU3o5NjZqX1dQY3dBNWhYMEJpeEU2WW81NWl4Ry1yZzFxMGMyVzAtdjVLU21XZ3VhMDhIRDdjQURBYXFnb1Bmd3BKRURTcjRKMUpjdXliNW1rS3dNTXhVUU1KdVlGQjIxbTRFa2w4eFlmVkJLbmRqajhORnJyQ2N0N2JaOWJiU0ZLd01vekd6V3dWcTQxMjRSNzF5YVNLdDlKNVBhbEpGdldrOXlCaTZuNS1kWWEwRnRrRlhMXzVuWmV3?oc=5",
+   "date": "2026-11-30",
+   "source": "The Straits Times"
+  },
+  {
+   "title": "Beyond the RSA-2048 Rumor: Why Pure Software, Steer-by-Wire, and Fragile Trust Demand Mechanical Resilience + Video - Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1kWFFYQV84U0o2T2x1S3JjWThDekdmc0tGNzlaamZhMkV1WThuT3VzXzByYVp6VVdxbFpF?oc=5",
+   "date": "2026-11-30",
+   "source": "Howl.Link"
+  },
+  {
+   "title": "German Cybersecurity Agency Investigates Rumors of RSA-2048 Encryption Algorithm Being Compromised - 富途牛牛",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMXEta0wxd0ZtSGZydEJSVEN6c1ZmTW5sUHVtb0JUMTk4bUFGamxuRHhEdVlWbW40RGhwZmtOZHZVZm1FLWxKbTJDYWc1akY3MDFGN3RMQzJvZ3NxNmlHd1Fyd1NMdHdDNjhsdzVoS2ZMekE2SGZnZWxUQ1hxZlMzT3h0LWxDSXAzMm85SVBqdFE2YzBWcEhScE1IX0VWdnB0ZGlUeUxxSDlkdzhzdXRjQU9TQ1kySWcyd3RrMjJybUZWUQ?oc=5",
+   "date": "2026-11-30",
+   "source": "富途牛牛"
+  },
+  {
+   "title": "Has AI Cracked the World’s Encryption? Elon Musk Fuels RSA-2048 Fears - Khaama Press",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wOThsZU5wR2JzOTEyclgyTmtBdXpfNTlOLUtJTG9jaU1RYVRJcXR1OTdlRG9rWXpMaGhxZXI2LVB1enFEaGVlWEE3aUR1XzEtSm5ZOGJwT1VBQmtMVmNWT2VEWjlNSzJfOTRXdHI0a2JOdw?oc=5",
+   "date": "2026-11-30",
+   "source": "Khaama Press"
+  },
+  {
+   "title": "Did AI Crack RSA-2048? Bitcoin and Wallet Impact - explainx.ai",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcTVuYjR1NlJ6T25YNjJHZjB3UUFJaFl1Y2lqYmZGSllHZ3VOam05bUJlUlZicEllcWtTVnl0ZDNULVo2SjRsbldheHNVbG91dlpWWlJ0WEZTVVJjWWxQYkQ4UmRkRUN3MEI4alBEWHlCR1dsc2NyeDRTSGcxa0QtR1h0WFVCTHNGWmVEa09fckxjMHBXZmZRRFc4RXdGRGVKM09XNA?oc=5",
+   "date": "2026-11-30",
+   "source": "explainx.ai"
+  },
+  {
+   "title": "Cryptographers form review group as RSA-2048 break rumors spread - CyberInsider",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNGdoLXNBaC1yTVIyUFVBSUh2REc5bGxjXzUwMlNsblpCXzlIQVdISVpmZmhCYzBOSzRWQVAtRklKb3IybDBVeXE1VU1maWRGWWtia1pwQmllX29fU3p4cnd5aGVYV3pVYi1HYjdoV0M5WFhDazdEOUlvaDM1Q3paaQ?oc=5",
+   "date": "2026-11-30",
+   "source": "CyberInsider"
+  },
+  {
+   "title": "Nine Cryptography Experts Question AI's Ability to Break RSA-2048 and Bitcoin Private Keys - KuCoin",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTmgtVmRrRGprbTBteWEwdjlyRzJYT0ZVRndBS19PdGZQZF9RT2FBMC1jMldBaWtmUmJRLTNMWU1zLVpRVzRrRS0yZjhLMFJoUElPUGJfNGZOUHVCX2xsYk9ENlFXX0NSTExVVGhManQ0d01LOUpfbUgxQzJsb3F0UFZUS1dHWjdvVXZFSHM3TzU2b19ST1NCQWFLWkkxa0xCaWVjN2NEekNhVzBubEVsbEQyaU9KVG5OeXkyUVJyS3ZmQQ?oc=5",
+   "date": "2026-11-30",
    "source": "KuCoin"
   },
   {
-   "title": "Researcher Analyzes Post-Quantum SHRINCS Signature for Bitcoin - ForkLog",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTnJxNFdCblE5NlViZlBGdkJjU0o3aE9fbnppRWxFZWw3czdfNTZMR1huM1QxWVNETEJzdE5BbXlhNHJyQWF1V1RVbTFZUndxbVhpSlZSRkpMdElRUm83bG1PaW5iazFxZ1RsSVdQVGNsSFlpSEJyU0w5VXlzM18yaDRJQkJFbXVvcFVHVGRZcw?oc=5",
-   "date": "2026-11-20",
-   "source": "ForkLog"
+   "title": "MIT’s Vinod Vaikuntanathan urges AI-aided prep as RSA-2048 faces new threats - FlipItMoney",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZllTS3VDUTNmMVJPUlk4azZCaVlyaWkwelJwMi12RUFYMjlQX3M5WkxBa3VyYW5rNzNBc0IzdDZSNngybnBYdzBCOHVnaERmS3BYRV9ZdDNqQXJaVXl3VUpJYXI2MmRKZjdFcmRNbzN1Q1d1NVBURVkxVENpQ2swMVlrc1lSOGZ3bXAwdGhxUjlKemFQLVUwcTNwdExVcTlOdTFNVA?oc=5",
+   "date": "2026-11-30",
+   "source": "FlipItMoney"
   },
   {
-   "title": "IOSCO warns quantum upgrades could slow blockchains, leave security gaps - Cryptonews.net",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81bGRWcjJYdjhRN2lqYUoyM2JtU3hOU002YW9JWWpmZU9yaTd5Qk10ZXVjc0xYdFNjX3l0VlpfUHlkN0w4ZWh1SnJvbHBEVUVya2FBMUl1eDQ5VnYx?oc=5",
-   "date": "2026-11-20",
-   "source": "Cryptonews.net"
+   "title": "Musk Fuels Claims AI Could Break RSA 2048 Encryption - cwibc.co.id",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UV2ItcGlyZXpDajltWTlELVptejdOT0FBem1kNjdDeUVocmp4WWhMbEFXckQyYk1OLS00M3ZVRmpqUEsyX0RqUF9MWnpqdG11VDJHUXlZRHhObW1jcW0wcTl3?oc=5",
+   "date": "2026-11-30",
+   "source": "cwibc.co.id"
   },
   {
-   "title": "Meet SHRINCS: Bitcoin's Emerging Frontrunner for a Post-Quantum Signature - Decrypt",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM2g5QXJaM0Ezd1Y0Y1k1TmsyZ3B1a3hHOWlCR3JHTFZFZlIwZ3loNk5mRDQtUk9iN0hkWlpqejg3TTBqTHkyUlVpSzctcHVEdmphaWZnSm43ak5jYm1IQ3pITXdXSm9QRjJ5WnNPZXNCU2UtNVJkXzlYTEQ3bllPM3FEdkdaS3NvWGhWNGpzR0xXNFNm?oc=5",
-   "date": "2026-11-19",
-   "source": "Decrypt"
+   "title": "Musk says he has heard claims that AI lab cracked RSA-2048 - 디지털투데이",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOb0tyNWhoWVAyc0hBQ0EyNU91a2lBelhnajdRTFUtSUlwSjRwY0gtcjRDZlEyR1hlZm83ZUJOU3NJV0YwTkpaeUcyZUtpb0tJamZFVEpVQlF0TnhGd2RLMEI1dE9Fd2FFOElwVnpPY3Y1MWd5ai0yRWl5eTNhVkFJVk1SVFcxUQ?oc=5",
+   "date": "2026-11-30",
+   "source": "디지털투데이"
   },
   {
-   "title": "Global Securities Watchdog Warns of Quantum Computing Threat to Blockchains and Finance - Bitcoin Magazine",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBBLUJZbm11QUFmaGF2MndxMUhHR3VRSEw2TWpnV2dZZjVZY0k5c3Noem5KZmdsX09VTnh4YzlWa0JseENnbTh0ZnBkUGg2SF9LZ3hVSlN1YjJ4dU5wUTRmakpGUjVneXRCQTQwWmRxdVFWZkNxZmFtdTIxbWE?oc=5",
-   "date": "2026-11-19",
-   "source": "Bitcoin Magazine"
+   "title": "Has AI cracked the encryption code at the heart of online banking? Elon Musk fuels RSA-2048 buzz - Moneycontrol.com",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPckZvREQtekxEYmxJUERha0tzbkg4eVduczdGNTE2a3VZVDl6anRUcEEteXo2X05KY3FWdWUtTWpVejlRVlZyMnF3X0syb1FtM2NYUEJyV3pwN1d5U0FTZHR6TFNSalluLWVtWC1Hdks4dlB3a0F6eDlzeDhDMmIwZUlRMndoaDc5aWpJMzhyVVFadFZwR2ZBTzBzSlZ4M2o1TEdtS1YxemN0X0RObFJEclRmbzlDNHlEUTVZSkpoWHNDSmZieWFPWFVXLTNLejNPbnRYRU9BRnJ5SXpkLWF0ZWg3TThrNHM?oc=5",
+   "date": "2026-11-30",
+   "source": "Moneycontrol.com"
   },
   {
-   "title": "Meet SHRINCS: Bitcoin's Emerging Frontrunner for a Post-Quantum Signature - Yahoo Tech",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbVMxaXVLVWxPcVkteHJTdnJjZWdrTmVYSU1MUTZSN0lzQXVWRVc0VlFSeFMyQTdHRHZpQ1FPc2dCM2ZFc1RxRUhRWnpzRHpfMkZOc1hhTWZyRjIyRkZTZWpTOXhBVE1oUjQxMDgzbEVXc1FfWmhXZ3pxYlgtRkIwb1NFZDJQVHk4WVFKUnBjamUyRWFGeFJEWURlTmlZUW9tOTFyd2Rn?oc=5",
-   "date": "2026-11-19",
-   "source": "Yahoo Tech"
+   "title": "AI Encryption Rumors Put RSA-2048 Security Under Scrutiny - Demokratis.co.id",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zSFJOQVNNMEtqbE11Tmh2ZERqRUlBQ09rcG5zaHdnRHFmMWM4RVFsZkUzRVJRenZOa1RiNWRhTXpNdG44c015MjN1RXF3UkFGRS1lLVQ2Wk5Vb09BcHcxSjBMSzlZTGNwbGRjVXRWUGpQaDg?oc=5",
+   "date": "2026-11-30",
+   "source": "Demokratis.co.id"
   },
   {
-   "title": "SHRINCS Security Analysis Details Bitcoin’s Quantum-Resistant Design - TOKENPOST",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TT1A4elc0NC04WjhDT05Pa2tuTDJxWHF3dGtJcElZOFVERmtWV1drbk1rS3g5Y1FzcFo0cUtTV1NReXNVZ1J6X0hKV2FMdGhFbnUwRFVaamV6eE0?oc=5",
-   "date": "2026-11-19",
+   "title": "Fact Check: Did Elon Musk claim that AI could break RSA-2048 encryption? - MEAWW News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYVo3a1pvd1Y2VVlvSUM1ODEtVnY1bXlTMHhSM1hDUXVGb2Q0UzdYMUQwQjRYSGY1SlJ3eTZDOHUwRDAtRklXREM1R1lNSmgtWmk4blA4ZE1wclh0dGFLWGdha2lSTW11OVRVel9yZWtsSFVnYjZ5SmpYWUdfdXNJTHM5UUM3ZURmME9ScWw5Z0xDREdMOVh3dw?oc=5",
+   "date": "2026-11-30",
+   "source": "MEAWW News"
+  },
+  {
+   "title": "Germany’s BSI Reviews Claims That RSA-2048 Encryption Was Broken - www.tokenpost.com",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41QzRna3NqT2JGVDNuM2loYUlqb2I1a1FmVDdNU08xSTlEQ1ctR1pTY3VvVXpLNk9hU1hPdV9xOFJlbTE0bUhJY041d0YyRVJoUGpXWFo3QTZYbWM?oc=5",
+   "date": "2026-11-30",
+   "source": "www.tokenpost.com"
+  },
+  {
+   "title": "German cybersecurity agency examines claim RSA-2048 encryption was cracked after Elon Musk raises alarm | World News - Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSTVldTZTamdwU1NibS0zWnFXNWVOV29yYkRRal9BdUpPZTJ6UWJpTy1XdEdIX0FmWm5ETzB6ZDBQQzJxQ2dzZVdwVy16Q2ZGeVV1dnNpcDZKd1lReTdMWV9ZRXU2R05zR2MyMXhoUkZISV96LXg2QzRQclJjbXlZeWo2UkNnUzM4aE9XdE5LQXo4VVVPQ29BWGgtUFFvX0poRVhUS0prUDN1UDhVSG5CTkxBdkdvZ1FwT0MyVDM4VnhpcnFQRk8xd0lFSF8yZ3B4OUFUb2ZHYlZOTmVnSW9ESUdxRVQ5aDFqV2NfVS01NjRGeEpEZ2VOVnFB0gH_AUFVX3lxTFBHYmd4SDNyZUZkSjR5U1dDQkVUbXRGc1pXVDNpb1M5RW8tMURhZ3BJSzZWQlZQVnRRZWhKUXFDQ1F0WTlyOVlhcWl2b281aHlGMmV2emZHb0kzdmNYdDRXWDFweWR0NVZFc2h2a3pjNlpiRnpFYXVYbUc2aDhUZGdqbGdjVWRuODU2Wk9Wam5SWS1GRTk1WnlYazNBbkJRR01LempFLUdMb1lsYldXVTF5d0V6VkVLbjNhZ3ZQV1NqUDRYUWZXZG5EZHhtbTdHUVM1S2c3eE9IN0VYTU4zTXdPd2Zldm9ldm9YXzhfLXhjUFE4RkhFejJmbFhjODI3VQ?oc=5",
+   "date": "2026-11-30",
+   "source": "Hindustan Times"
+  },
+  {
+   "title": "Elon Musk Says He Heard Claims That Leading AI Lab Cracked RSA-2048 Encryption, but No Evidence Has Emerged - FinanceFeeds",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ0FUWHk3UlpjaERzanppZEtUVzBvN3JXSlQ2bmI3dk02Z1lmbVlYTWdsclNacTE5UVFldndlOWxVWV8zNEZTaG1nLTFvekdjSU5wb2xsWkdIbUl1eXcxaEdiVHRkN3pzZkZwN0JfNWx2LXhybUozVTQ1V3gyMmV2OEtWaDFveFZMaUVnbG1mR3VoRHFfOXh0N2c4cm5Bd2lyVW5VX3NlS2gwVzZRazhyZG8ycG1RZ3c4T0hjWXJaUVlTTEVoVjNtb2FNQW8?oc=5",
+   "date": "2026-11-30",
+   "source": "FinanceFeeds"
+  },
+  {
+   "title": "Elon Musk weighs in on rumors of AI lab breaking RSA-2048 encryption: Is Anthropic involved? - The News International",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcUhKRExqaGNSQkNxdERobE5pUHhkdmRmZEFVdmFlaklLZWs5VTJxdU5ndW9sRHRPeWVNdDZvTkpHSmxEWW9oNjNxZGlablZnaW1xb2NVLXhlRTJmVUg5Z1Jwd0RBcWlabUYxMGlvSVAtRHI4UnhTdTVKMFFURHlyQUxjMnNPQzdMLWJGNEpwS21ucmZJSEp2MjA5Z052UFg5RzFUX2U0cFlyazkzVWdsUFNsWDM5b0Z4eVNBQ2ZPbzJGOUtGc2s3T1YxTjXSAcgBQVVfeXFMUEpsVHltc0V3SFpQdjNkSjRwajlaMTFJM3RVMFRYUllJcklBUHdPeEhFYVc5UUFRdDJVZHRualRsZ3VUOGlZbVNDRzVWeGpnLVIyWDQ2VFBfaF9jSGRVRnRyMlB2X1NvaUFEcjl3MWd4X29ha0tabDg1MTB0TC1KVzVZYjhUZlYzQjJtR0N3MnJtdWgtSHY1Z2F3V0FaZEhCa2tpaXo3YmhLTnRNM2VwODJzVDV4RFJiZFVIeHBvQ0pxV2tjSU9aNUw?oc=5",
+   "date": "2026-11-30",
+   "source": "The News International"
+  },
+  {
+   "title": "Musk Says AI Lab May Have Cracked RSA-2048 Encryption - Cryptopolitan",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GSkI4ZmU0c0lRZmtWcU5reXZrVUV0am5xZnJlV2ZSVHQ3QTVKdHdxRHRRRW5kRWdhQkNqNVp5UUhpLW5KMGxxN1JUbWlvR1M5VzJSNFB2bmJIcTdGRXJKNlZ1SjVGSGps?oc=5",
+   "date": "2026-11-30",
+   "source": "Cryptopolitan"
+  },
+  {
+   "title": "RSA-2048 explained: What happens if AI cracks the internet’s security system? - News9live",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV1UwSG9pdFJVTWdNRkotQjRtUmhBV3RYUzNUUE5FQ05aaEY2LV9YRFhIZkR3VEVsUHFabUxqV2piTlJod2pSYWYwbjNvUXpyT01WUmZ3UW5zdldaNFBjYUhza3F4UTZFSUZNOGVhclJQa2FlWkk4MkU3dDk2SFhBVEQ3MFdNMzRSMmhudGEwVDg1c1N0cnRWQTFTT3JDWlhDQVRNQXAzT19OSG5SSHpQaWdERXdTdTFBN3Q1d2RtbDV4MnAzVjdwTmpiRVDSAdIBQVVfeXFMTU01WXB6VHEwemdKTzNkY0hpaTJzSTBBSXhhbEVrNTMtZEEzSXZJb1VFaUYzQ3c0dFlkOUdmSENVR1V2eWF2cW9vcXVkTmxvckFlM1J2ZGlJenVDU0xiMjVxanVrM1ZzTHNxZ3FfZDk2Q21lajVHSUJxMzExMzFTU0hVVmI0eVJVQlRVTm5SUzh3Ny1oNzZIbUdwUlVzQ2tJNEpTSFFPY29QYkplb2VscVFqTGJpdVN0TmRLRjJPQlpuT3BSMXp6c0Q0eTF3WEtpejFn?oc=5",
+   "date": "2026-11-30",
+   "source": "News9live"
+  },
+  {
+   "title": "Elon Musk Acknowledges Rumor of AI Breaking RSA-2048 - TOKENPOST",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ocnBFVWRXZUhYMzduNFJYaEF2Z2gyRzVZUHJoZlB0VVRSV0RNVTVZeVU4V0xZOWRIZTg4VjNTaHM0U091ZjBnMzJUd3VreExfZ2VsTmVOU000OEk?oc=5",
+   "date": "2026-11-30",
    "source": "TOKENPOST"
   },
   {
-   "title": "Bitcoin Quantum Defense Could 'Change the Value Proposition' of BTC: Researcher - Bitcoin News",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTEZMVmRfLVEwdXVNTHd5bjMyQXQtMHhXcXRIb1F5bXBWckFZTzREVVk0MHhGSDJpMzhpSlhOdG9Za0xJMEpkbWRVM05BdVhzbWpEUE5wdm5uRng3ZXBjaVB4R3FoREpKelNRWGRUa0lJalV5QTBHamJoamlrLUxYVV9lRkF1azZXV0Y1YjNpYzZOV3BJTXVVMU9VTGNMS3FxOVE?oc=5",
-   "date": "2026-11-19",
-   "source": "Bitcoin News"
+   "title": "Germany Investigates Claims That AI Could Crack RSA-2048 Encryption - Coin Edition",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2UwUG15T2FRcGNRUTlJN2VKZ3F1Ql9YM3ExYmNRdHJtR1A1SzZxVHVvQUdWd3o5NHNZRXNCV3RpSUktNHh2cFl0SGluNG5Ec3dEVU5IZmZPVTBNMy1EdnlGR1RYYndRRFdpMy1lcm9NMkxQZHZ5NWdJaVVadGZZaUdlektPMFVZR2ZwRFBiSmgtUi1fb0dhZzhpalpkaWJPNVA5Rmt5d1dfbC1sWVE?oc=5",
+   "date": "2026-11-30",
+   "source": "Coin Edition"
   },
   {
-   "title": "Bitcoin’s Progress Towards Post-Quantum Security - Coinbase",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVlFmdHU3bWkyVFdvbVFQN2thMW05blVCQzZVdkc5SDhKc0JMcEdxLXhtT29BMDd1UGFYUVgxRlNiOVJybmNDbTU1Szg2Zk1fMGxrUDg3TDJIYlgxR1NlTjVfZ19LNHVkNlItUXNnNmRrQk8xc1hqR0RMQmxtc2ppcWFHbw?oc=5",
-   "date": "2026-11-17",
-   "source": "Coinbase"
+   "title": "Anthropic Paper Hashes Point to Lattices, Not RSA Break - Cyber Kendra",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLVhrSDRhR1ZoNXo3djNIcVYycnFwcF82VkRKWXZsUlZlWnhzVnVSUW1OUDJueHlrX3ZMNlV5SmNlV2t6aHByMkN4bG4zNHZ6NFdrMW8taUlueHRRWGN1NnAwZTF4bUpIYXBQUWlWMVJ6ZzVic3NDY3JzRDFZYlZtVUVNMlhEaFhxdWZIVWgxUmNoZm1zSEIwRlJR?oc=5",
+   "date": "2026-11-30",
+   "source": "Cyber Kendra"
   },
   {
-   "title": "Falcon-1024 Emerges as Top Quantum-Resistant Solution - Coinfomania",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVFNJdW5zRzh2MWdPYW1WTVBydWUyQVEtVTQ5Y1RBRzQ2bk5HcnNXTDNtX3RKdUJUMFJWTjFTRTZHazJ0UjRfVGZUdDVMa1FPSjd0UDNpbEM1dUV1STRSUlpsenVxUHR2T3p4ME9pbWRwQ1N0RFR3UlVoWkZOc01HMHZ0OEE?oc=5",
-   "date": "2026-11-17",
-   "source": "Coinfomania"
+   "title": "RSA-2048 Encryption Crack: Musk Says AI Lab May Have Broken Internet Security Standard - theopenpress.in",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb3hneV9CeTlKa1oxTTZ0WVFRNzdYSTdXdGI4dWwyQ0d6VEJkN21oY1B6OVk5aTdiX0ZGNjhGRGJFSUoxOWZ4dlFsX2JpY2pvQWpfSDhXQ0ExVDdIcnJJMXdkTldhTjlNQk44SGdwZVRONVMzbFlzWEVsMW5HblJUYw?oc=5",
+   "date": "2026-11-30",
+   "source": "theopenpress.in"
   },
   {
-   "title": "Quantum Crypto Explained: Risks, Fixes, and the Aftermath - Coin Gabbar",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYWtVNmFTRVdMTEpKbzV2ZmJsZ2Z2cXJzQ2N2YTJwN21EYnBXMkp4LWdWTnNhVVpfbVY3T2h1U1lTQzJGMHBzY1RicmRDRlE2UUVMd2Nrakh6QzdJT0NhOVdwdmZFV0V1LTAxM09oU05td3c4N2gtb1dnZTdmZ2pfYUtJMkNGN043SVN2Z1RsSHhfRHc?oc=5",
-   "date": "2026-11-17",
-   "source": "Coin Gabbar"
+   "title": "Elon Musk’s RSA-2048 Remark Sparks Concerns Over Cryptographic Security - Coin Edition",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY1pOeUtMdDJmWkJsdHpTTFl5Vm51WTBNcmRHQVd5SDZJZnhkTlg2QUdWNkEwUGFmaFlsRkdEeEpKdWZ0TUw1d2pvNWxmZjZ5WWxNMjg3ZVZOal9XZzRSNWNVdkZnRW1rZHlrYmk2RFJNTnNPbExyS0V5ZExNbHRyZFVfY2RFMkdaak42bE9JSlhfQWg2bGJ0bEZ1QQ?oc=5",
+   "date": "2026-11-30",
+   "source": "Coin Edition"
   },
   {
-   "title": "DeepMind reveals two flaws in 1024-bit RSA, 2048-bit keys stay safe - Pasquale Pillitteri",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaExUeGE4YWNfbE5qNEdSeExqaEp2R1lOR1NNckFxS1hERm5sYjc0b0N2TklfYmQ2a0g5WGlmX1B4azQ0NjlBVmFoNEw1bFllUVNEUEMyT1hGNnZKRWljQ05LeU5QVnJiZ1BoamRvMFM2SkVkcDlzYUtPRmxiZkkxMS1rbl9vQm5xeHNj?oc=5",
-   "date": "2026-11-08",
-   "source": "Pasquale Pillitteri"
+   "title": "Elon Musk says AI might have cracked RSA-2048 encryption: Should you worry about your online banking security? - Business Today",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPcFBhWXJfSEgzUUlYRUswTG1sMmIxX1I4RUluVFhibW55ZF9rNF96S2ZKcHp1LXA4Z1JqYl9XYmpGM2xkbE9HTlBvQ0R1MTdXMEVYMlBHVUY5RXVLT3l4b29PSk1wUEFMSlpXd29SUl8xTGV4Sm04Y0hHVEF6SEhMX2RCV0RZeF9KanZkeE1sMHMtbWh3dnlOdnZ2Tm5YUTFGaEUzYVpTNi10TUR2QkpSeXJEQ3VtN0pPY3pTWjNrdXp3alA2aEtzckhsWWhjQk94SXMyOXZ2MXg1LXhZMEtpbUZfMWJRN0tEQllFQ2F1M0lObE9RNDBvcUkxV0hyMXR4OXh2MEEtVDXSAY4CQVVfeXFMTzR5YlpEdjJ5MFA0TVBRVGN6TmRob1Q0VnlQeDFITVZQdUJfVjhtaGJLdXFxUkVzT1VxWGxheXI4SXVFbDFOZTZjSjdHRXJWQzFjNDUycG5IQXpvQjRVOHd4aWoxZ3dvdERleURlRDkzQzZfRkZROTZ4QVJmYlY0OGlWbk1KUXE5cE1rVkNHU0tPTHNrQ1dnSjIzdTZEcTExMmJJY2F0Szd1dVNjWlM5a0lXaUVQbndjSTM4QlBKdjB0a3doQklmdzJlVU1qSGh6RTlSNUpFOHNlYmF3d2h5MDVQNFRiS2JZLWVPVjhKSlNwRlFFNVlaZ2c1MEs0RTAwOXJheWN4TTVZbGhzbjl3?oc=5",
+   "date": "2026-11-30",
+   "source": "Business Today"
   },
   {
-   "title": "Quantum Computer With 22,593 Cat Qubits Could Break RSA-2048 in 3.14 Days - Around Prague",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV2w4SXdKamkxNXhWRF8yS1RlR0dVNTJ1NVVtbmFoVkpLZzlWaTUzOGJ1djhaVHhYZk53cnQ5bGU2N3ZZTFdhcHpCVHFfQlBZMEVFaG91ZXhQbTFhSEpmdVNMd0gxbHc0dFVpaUVHWE42a09ZV3NDbk91VU9TR3VsT2hXcnFGRUpEa1ROWFVhY2VRZXBTMkZZNXJ4dU5sNFN5Q2JKOW9fa3V5NmhGWGg2NUJrbw?oc=5",
-   "date": "2026-11-05",
-   "source": "Around Prague"
+   "title": "Anthropic Cryptography Breakthrough Fuels RSA 2048 Security Debate - Limapagi",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VRkh5VTByQjVtWTVvSlhLeHktazh2VmstX3lobllKVHRWVnJWMmFWUWI3ZmpPTVc2eWhtbkh2R0h1ZUhfZmZ3bFNBb0gzMF9NLVV6XzNyYTlkQVItWmQ2eUVtMzdBLXRubDY2dXhET3hkVFFl?oc=5",
+   "date": "2026-11-30",
+   "source": "Limapagi"
   },
   {
-   "title": "Researchers estimate RSA-2048 could be cracked in 3 days — ScienceAlert - UA.NEWS",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb3dsTjRfUHVZajFFVmJQR2xkWUY1MzJraVNjUjBiNVFZYllkRlhNNTN5NU5yUnVBRVdJS05GSXdZZlVMMkNlTGVCUUI5UnprOEl2U2N6U2VkOXJIU3Zyb1hFa2x2bjYwWV9DQ25abUxQYUNmdlVIWGpuWDItaHRFTGNqaXM0R1ljWUdZSW94UTVnNFVhT1JEOHhRLXNCR3At?oc=5",
-   "date": "2026-11-05",
-   "source": "UA.NEWS"
+   "title": "Could AI Break RSA-2048? Chinese Lab Reports Major Cryptography Advances - ProPakistani",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWTlIdHY5QnMwS3lsTG1zU0drVG8yUzNucEZxY0lyNmVIVWpxT2tzTzVpYkU3NlhXNWs2U005bTZBell3WEMtbjlpWUZjWERpQlZITl9DaVF6THlMZG9saG82a2UwdTJLTm5TRWhKTjhlSVIzVGlxVk9NUFpROU9lc0FPTk9UVEhHQWsxNFVJYXVxQ1REVkROYjhJbXFpMUxsYkprc3VSUG5PTDDSAbABQVVfeXFMTVFmcjI2UDB1WkVKczFwd1lDb1U0VHdiZzFyRDhaWS1mbXB4dW5pQ19fOW90clhFWFBJaEc3MTZ5ZVRmdl85LWQ4OW5QZDl0bl9jTEhBZjRPcTJFbGtmYU1COVFEMlRnaVVGS0lBcVY1aGFvT200SGNTUTRxQXIyeTJWTFpISEZRN1M5MDRSSTRxVGJGSml2dHQ1V1YzSWI3eVpHZzVLWjh3ZVV4b1VmUEY?oc=5",
+   "date": "2026-11-30",
+   "source": "ProPakistani"
   },
   {
-   "title": "Alice & Bob study: quantum computers could break RSA-2048 - NewsBytes",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUlweVBPZTNmSWpvdjFpbDdEQXBxUjlEMnBVbzZjRlFyV0N5SF8tTWx3REl4Z0RUazBCLUEwNm9ZQkVpMXBmYXFPQmlXd1JVNExITmVWUlFKMlZEZ2JnOUFhY2RIcWczUW8wa215NzdXSllyNUhLQzBiaGpKRjFVYXIzYlpwOGlrOWpmUFZfMDh1em4wWXZxSXNqVnlKdDZxWm44?oc=5",
-   "date": "2026-11-05",
-   "source": "NewsBytes"
+   "title": "AI Lab Rumours of RSA-2048 Crack Spark Concern - News Karnataka",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0lzRXlxQ2NEd0s2aXgtNkMtUDh6Tk9fR1RZc0JUSElNd1FfMGR5ZVloN0ptY19XSElDcmliYk0yTjdPWWN6UHdKREV1anB5QTNPbnk0Si1xaVZXdDBqLTZQZ1kybHRJZVJUU0hrUGdrLWoyVFhrZlpkMTF5VGlsYTV5a0RocGptczdHNm55OXhHMEFMa2k1dw?oc=5",
+   "date": "2026-11-30",
+   "source": "News Karnataka"
   },
   {
-   "title": "Compiling Shor’s Algorithm on Cat Qubits: 22 593 Qubits to Break RSA-2048 in 3.14 Days - Alice & Bob",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX09WMUpQdzVOeGEtWWI4b0VQazZncmNDWVRZUGZiYXhheTdhMDN5WTJkV0F3UV9oek14NGNqNnI0NlA2clYxanhPVUJ4a0NMMDg3dHZtTzhscTE5NUpBak4zRHZyeVRGN1JZSng3QkdIb2Mtcm83MUxNMjE1LVU0WmJrNC1xMXVlLUY2R1RtZ2ZkRHdBS0lpVGx0NEg4X0FNWmljSTVlMDVtWXVVWjBHVDJR?oc=5",
-   "date": "2026-11-04",
-   "source": "Alice & Bob"
+   "title": "Singapore, Stanford, MIT Cryptographers Form Review Group as AI RSA-2048 Rumours Flood Social Media - International Business Times, Singapore Edition",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMDd2bXFOTnlZNmNxeUxkTUVPZTlWTGRkSEJHbDc1ZUxnNGFQQVRtelRPV29LNTVyN19rejlXOXVidHBBOHV3Sy1FS2hPNU1SanpnekhraFRmOUxseG5UVzN5NmdFOFdXMlByR3RQUkFZejFWUHlLRmIwTUtDbzVnNTFBQzFBcWxKOTEtcDFETGtXOGZUTGJ3bUViaC1RbGMwN3lRWkszWGh0aGtqQmxnVXJlLU9sN3lBR3BSWmJNbGc?oc=5",
+   "date": "2026-11-30",
+   "source": "International Business Times, Singapore Edition"
   },
   {
-   "title": "Alice & Bob Demonstrates End-to-End Shor’s Algorithm Compilation Requiring 23,000 Cat Qubits to Break RSA-2048 - Quantum Computing Report",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNVZ2VFFOUUdjakRGU253YVlBSFhZM0VtNVkyQ010d25MYW1yRlB6UG9WbkF4U0g5WjByQkFHelJiNWVqbWFheXctX28zaHJuVXBvaUlsWlVGbEo1cmZQTDlVbnlfaVM1dThRTzM1QkMwV1lGSExBaTNkZkZLbmY1TlQ5amlPZ3Z4d1BMdkx0SmU3Q3UzNmVmSjZwTFlSNDVTQWdTb3hia1paWGJBdGRsZlNIWUg3TTFSNUdmM1hQNG1Yblp1Z1F4eVpLSk9hbVVxYTlVYTVNWEp2QdIB3wFBVV95cUxNMmdlNzBqUm4xMjFFTG51TlhWdkp6R1VqRk16SUdneExkOGVyVmxTN21TVlpORjRkYnM1b0JLXzk5cGpzaWZVSVFQalhSUzFmNkRqTXFhWmYyYk5GRnhpM2UzWTYzWmpFdjBGenI0cFlmcHhxWTNOeXRfZTdOU0J6QUZSekdxa2V4SmpIQXVJdVZ4UVppTDMxWmpzeUpGbXIxOGt6RE04d3JQWGVlNnI0NXRiTmJFVHRiOXFQak16VklLOHFBN0RRTUlGQXFCRWRNVXNOQmltMVN5OVNKWVk4?oc=5",
-   "date": "2026-10-30",
-   "source": "Quantum Computing Report"
+   "title": "Musk: Banks and stock markets collapsing, accounts under threat - Revelation: AI breached RSA-2048 - Bankingnews",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSlE0d2JDa3JHdVlqQkxKa0FnblEyQkhacXhUT214YVJTbWhaT05hZmxicl9DYlFIYlVqakhpcVdjc3ZHYVBjRzFjRXFiWjlMbThGMm9ZMlpXRmZIbTFfSlVKVkV0OXJxbjUtUWFnU1NGTkhUYXJoRWx4U2phbkNMWlQzZkpyV2VSV2R4bzJfMmdkMWUtM0tmejhxRGhBYnVpVV96eWw4TFZYQ0Jpb0w0eEpBeGotcjUtQmZqcndWSml4d2JGNm9WU19MNFFnS1J5V2pGR3NJaWJmNV9y?oc=5",
+   "date": "2026-11-30",
+   "source": "Bankingnews"
   },
   {
-   "title": "Alice & Bob Claims New Benchmark for Hacking RSA in 3 Days - BankInfoSecurity",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQXJncnJrU3hqTWRMNW5UNXBaVWo1NEFQcXpTNUI2N2pnb04xMVZTcjVJWE15UTMwcXhaSEdCUzJkSzBTeDItSmV0WE5rZE5TZXV3WGdCb2lLM0xGSjhYOHJNRHJYRFJqWVMyaW1IektQanZnM0FUbGE2UW1IWG9JdWg3eVVLeTZWTF9nc0dwZ3NHU0JmZk5iZWlXZl9RUVNjbGdj?oc=5",
-   "date": "2026-10-30",
-   "source": "BankInfoSecurity"
+   "title": "Elon Musk Responds to Rumors of AI Lab Breaking RSA-2048 Encryption - Hokanews",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR2xpVWtjNHgzbDhtb1VSaUZ5ZnJtQlN3TGgtb0cwcUNQcG9ERHd6ZWV0OExzc20yenJjdm9aMkVzejhBaXN6M3VuZnlPcEVuOEtuNnJWZ1pkckZCbW5udTN1cjNteEFQbmRlRDVvVUZ0LW45QU04Z2ZGOTV6MGlyRll3?oc=5",
+   "date": "2026-11-30",
+   "source": "Hokanews"
   },
   {
-   "title": "Alice & Bob Estimates 22,593 Qubits to Break RSA-2048 - The Quantum Insider",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdC1TUlgzWGlLbHQwQXAwUU9FMWRValB5S2MxMWRHRWZUcmplcEZlYkJwOVRuZ0dHVXhNRVR1TVp6aFgxa2JoRlJUWlBSTlJjSEVuVS1peElSemZxSkUyYlZ4eXBjRDNmZmFBN1dwTFJVX04wcVg4SjZFakwyNy1zVWx5Z0FnZw?oc=5",
-   "date": "2026-10-29",
-   "source": "The Quantum Insider"
+   "title": "Elon Musk Responds to Claims That AI Lab May Have Cracked RSA-2048 Encryption - Hokanews",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FQ2oyRUU3VXd0RGJGcGl4TW5OVFdOcGFJcGJLX2M3SkRjN0RHQlpDUi1fblRYQmJ5ZmVHWXZnN29BS1J2VkdlVUJIbnBONUdCd1RBVy1xd1FDRUU0NFRPeGNaSjdKVVpmeFIzOWh6SDZHLW5RMnhKampFQnlmOW8?oc=5",
+   "date": "2026-11-30",
+   "source": "Hokanews"
   },
   {
-   "title": "Alice & Bob: 22,593 Qubits Could Break RSA-2048 - PostQuantum.com",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WSjF4dElFMEpvZnVtRTV1OW1qQm1FaGtjS1ZBVkpSbVdOdjZVQlpyTU9WRWJOblBzdzNydWpncHNNNmYwSWFBRmdmenRtWGxDQ3l5c0lUSWZkV3NMUWFUT3hWUTZXSENTODVyTFJMSmJhNGhJMkE?oc=5",
-   "date": "2026-10-29",
-   "source": "PostQuantum.com"
+   "title": "Bitcoin quantum defense proposal aims to preserve wallet features - CoinDesk",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOHVrRmxIM3VhdFJWTFNUa2VyVDlzLVdCX3NfMzdHdzZwWkxRR1pJYkZvUXRfQllqRzRkNFMybXk1TjlBSXlkMEppYlV6YjBETkpodmVjOXRlTE9qYy1wbEk0YlZEczNVRHdaN0EydTVUX29yNFFINm9kTWY4cVZGNWE2THBqeVZlcVBIdFFidENrZUEtNkxKSERtZ09iazV1MUNIQVU5ZzlySF9fdUswNEw0UTBFTkxUdjlQU05fMFN5OFJNMjREag?oc=5",
+   "date": "2026-11-30",
+   "source": "CoinDesk"
   },
   {
-   "title": "Alice & Bob Reports Lower Quantum Resource Estimates for Breaking RSA-2048 - HPCwire",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWVVsbjZCRl9YVnJWTHk1d3dLekYwWU1WNW96aHpQOUx5REVXMnJyZUNtWmVJd2x3S212a0pOM2k2dFltT0xjd3BFQW9GVVpBRG1vQWRKNmtWbEFaNlpWUU9UMl9jM1lKZVVRbGFFTlVuanJuN2VmNVd0LVpFNUs5N1pRRWF4YlpJWVlfZldhVnRLLVVmVUh1OHdla1dZcVBKclBMcVVlQV9Lb3VrRWtZ?oc=5",
-   "date": "2026-10-29",
-   "source": "HPCwire"
+   "title": "Localhost Research proposes NAEST quantum-resistant signatures for Bitcoin - Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd0h3cWFjN3pVMXhhMDZJR2hiNng1cFpSakNpOFZSMVA5VVRkZlVKeXVUWHhnTUhYS29KWjNYRUJkalVXZ1ZYdElEb3FyenhzREJnTUc3UXJvSGVfVGN2bHgxdzR1VkUxSzJROHQ3aG9lcFltV2pBNzFTc1RUV1VnRVg1YW0?oc=5",
+   "date": "2026-11-30",
+   "source": "Crypto Briefing"
   },
   {
-   "title": "Alice & Bob Put Breaking RSA-2048 At 23,000 Cat Qubits And Three Days - Quantum Zeitgeist",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqMndraWhxTHhWZ25aVk1MWFpuN19jeGdkNWtYYkpIWGJVSHZIVVZGNUtjaGQ5d3U4LWFtcEREUF9xN3FBTHE0ZjNIUmJfTTB6bENLT1ZNcWtRQXg4UXFZZG9XTjZoQmVud1VB?oc=5",
-   "date": "2026-10-29",
-   "source": "Quantum Zeitgeist"
+   "title": "Could quantum computing threaten Bitcoin and Zcash? - investingLive",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaG9NQmdzWUJ2dm9OTkE5Tk5PUUF1SXRmM3JNdWV6TGtpbElILUdDY21wMmJWemFQZE1WSUM4dTUzdnRHZUI1VUIzVFh4WTROMC12cDBEVGVDbmN1Y3JSR1ViY1ZnNUhIRFRyakZ3Z21Od1M1UlktVWhsZDFQa3hkM1BXTUE2MTdQNlAtRmlob2o?oc=5",
+   "date": "2026-11-30",
+   "source": "investingLive"
   },
   {
-   "title": "Pinnacle 1.2: 72,000 Qubits to Break RSA-2048 - PostQuantum.com",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JN0lVdWVJTE1IemNkTGJra0ptS3U1b0Jod1JEQnhsaGxwdDNFOGJGdFBEV245V3gweTlCak5qM1RGUS05ZHdidUZHMk9XSmhBMjJnWnExR1ZYU2JybDR3djhybncwU3ktOWJGbGx1aEJ0RXAzZHc?oc=5",
-   "date": "2026-10-27",
-   "source": "PostQuantum.com"
+   "title": "LayerZero develops second post-quantum proving system ahead of Zero mainnet launch - Crypto News",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NaUQxYncyaUhGZ3drWklpUUdaMTFwcVJwbXFRT0UwWVRWdFpka204WEI5Rm01MDdQQkpkemZNQUI0bXNPU1lxUThGUWhMVGdDd3BfQTNPcTdVdEZiY1FyZThLNDMtLWFVdmJsa25oWTdwTmNIOTRpUlFR?oc=5",
+   "date": "2026-11-30",
+   "source": "Crypto News"
   },
   {
-   "title": "Iceberg Quantum Validates Pinnacle 1.2 Architecture with Crevasse QLDPC Decoder to Reduce RSA-2048 Factoring Resources - Quantum Computing Report",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTWRwdmxQa2dOcndTaVNEMy1zLVRJNkkwMk1NbHYzSm1mbmU1MDlXc1ZzM09HR3lyRmVoZFpPWGlia2xSQUs4UnFrU2ZIZk00Q0kwbV9lTklQSktLZzlSNHdKeUtZM1RqS25DX2NkUXZXZXlaN0ExbnZvU1lYUjRHUUFHWW9LbUczVHBpZW5kbTI1Qms1cF9sY0xJMjJCdDM2V0ZIRXBtcGxtZzc1ekRMQXN6V0dhMDQ1Zm5GNEhWc3NWS2dEd2lEM2ZWSVZwdmdKSy1FVTh4aFU1N2wwU1dDOE1PSld4Qk10YVHSAe8BQVVfeXFMT0lLbENYek5ubVpzVnhZMXluWGt4YWQtSGNEdHJsVlNSdmZKUUZieVVCMVpGdXBoY0pTVDZuM0pPN0k0andKNGt2R05UVGl3dEQ2WUMtNnZ0WC1TSXR5by03aV9UcUxzcnAycTdkcE1saGtQRkR3VGYxY00zVV96djFoMElOVWVhSGRGeTFpYlZsMTF5eGhYU0Z4aDZjQUpLYTBVVXphaERjYU9DQnNVOTV6bENrSDBmRWlpMFkxUW1PbTdRUXF3SW55LVVBX1Fab29seG1uX0FfcTVYckk3b1dEaUI4UFp2aVZ1Mlk5U1k?oc=5",
-   "date": "2026-10-22",
-   "source": "Quantum Computing Report"
+   "title": "Anthropic plans announcement on post-quantum encryption security - Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41SS16SjcweTBxcDBxd1dDTmNOZnBfZzJ3T21RZzZ6Rk5MNUQyd0dzNUZPSU0wZ0JzN2NHT0MwZThGbGZrSXZzbHBqV1hyZGVCd25ta1RDUHZNem1rajJrWXhlVjd1RUF5WTRxRGZreW1qYU1rRUFKQ1FoYW05Q00?oc=5",
+   "date": "2026-11-30",
+   "source": "Crypto Briefing"
   },
   {
-   "title": "Bitcoin’s Post-Quantum Solutions - Ark Invest",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWXZqV3VPT2VnVU5JZmVNV1d4TGN6RTVubFVEYzlQbGpkR2VGNVJHR19UcWtmdzJHQkJWeUg5VU5aT0k2UnExV1hFdnR1aFVxVEFVRXJWVENxTDVpOFJsLUNHcjFTZW52cEF5eXE0QjNVbnJmR3RmVjRUbjBaNFI1bnZ6eXU5NTNTNy1NbQ?oc=5",
-   "date": "2026-10-14",
-   "source": "Ark Invest"
+   "title": "Anthropic's coming crypto result targets post-quantum encryption, not RSA - MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVUwxcllZS3prSEFlUFFWSGRzaktfTENsRjctZm1oWHpJaVllU2RDd0dFYzFQT05nLXVFTUFITTRqZ3RKQmlrUjYzWEF4dVBrN2xwUVp1RHNzUlp4YjZHM2JVY1czTTRnRzJSOVJJamtZUnhBRkFwZkJBN3Rva2dDaU8tNFlsZjdSR1FYcUFhd1NGSTBJZWFN?oc=5",
+   "date": "2026-11-30",
+   "source": "MLQ.ai"
   },
   {
-   "title": "Working Together on Bitcoin’s Post-Quantum Readiness - Coinbase",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUUtjY3pOQ1hOS2FNc3pIRjJHOEw2VTJEODNFRmQ3emFuV0I1R0FmMlZLNGlSazRtRVVIWm13anI1Mm9pY0o3N2FiVzNxNW9tSWtVOFhoSWVfMXl3cXNldmdlcGs4RUVjaW1nNXhkenlSOE5UNm0wYnZXck5BXzVGUnhB?oc=5",
-   "date": "2026-10-13",
-   "source": "Coinbase"
+   "title": "Quantum-resistant technology gives Zcash long-term support, but macro headwinds dominate the price action - investingLive",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbElJQTJIZjJzT1V6Mk5POG85cFU4SjRLbEctMzJKN3B3Ym9KZlhZTFFBUTVudjd4YnBTZkpLT29aSzRmZUxUd2VOMmRUNGEyNDJWUHJNdWZGeUpvYkh3RllNSnJSb09mcTNvQU9BeHpMbHVTOEQxWGU0eWtUNnJqYmxmNmlRWUxrVFhYNjJPbC13RGJDZTlRd3ZyMzh6bHdtMkw0Z0IwRGk0ZVJlVHl1dWNFUnF4ZGpqV0xoU0RDTGFzLUl2YWFVMHA1eDV3WXlvTTd4TEhUOXRHS0F0Rk5F?oc=5",
+   "date": "2026-11-30",
+   "source": "investingLive"
   },
   {
-   "title": "Coinbase Urges Early Work on Bitcoin’s Post-Quantum Transition - The Quantum Insider",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSFF4eUhhei1KRVVtTklCMEhiMmNzcjRETFd1a002cnM4R291dzZGekpNT3RCMmdyaDVZWEhxaGw1Tk5BY2F2amhhTW1NMkFSYWNpRGtrQ1FzQjFCZjA3MlNfMXk2QXAtMjQyUklQOGJEdGE4SDBtZ01wekNIaUl6X0JLbXk2TUxpNlRPWEQ3UGVjX1FnUzBWbXdkcm9qVmFZNFRxSDVn?oc=5",
-   "date": "2026-10-13",
-   "source": "The Quantum Insider"
+   "title": "Ethereum post-quantum upgrade revises validator rewards - The Cryptonomist",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9aUFlYYmNzU3VkLURIVURtWDhnMU9wdnpiZzczSmNCZXNUcFVteGpnQjg2LUJfQk51OGYtT2o5Q05KMDI5ZkREaDg0cEc4UVlBWVotWV9ZckwwbEwxVFZBMWpCczNac1VoSWN4WDlfU2lOM3g4dVhV?oc=5",
+   "date": "2026-11-30",
+   "source": "The Cryptonomist"
   },
   {
-   "title": "Coinbase lays out flexible designs as key priority for Bitcoin's post-quantum migration - The Block",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNmM5bjU2RzlNTGR0a0J2MnZaSHVKdDdvX3RsRmJocE52UDQ0cFRta1B0R3R4dmhfNFVFUU5oYTN5bkdRVUlHR2QtVExJT1h0NVlNYTFTbXBpZ2NvZUQtbFBlUF9LZFlXT0g4RzRNME9NSGNxb2Y3cE8tR3VhODB5RzZMcTVieDh1dEFzdVJRUWlVNFhIVzUwbUFMY192Zw?oc=5",
-   "date": "2026-10-13",
-   "source": "The Block"
+   "title": "Anthropic Cryptanalysis Breakthrough: Post-Quantum Risk - The Cryptonomist",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWkhxdHp1LUtJWlFxWmNMYlF5dURJQlBnSnlmTGhTRnFsMEpyZ0NmekpvNlVRYUpWZGwxTDdabFVIQjFSUjZkVm95MnBXUmdpd3B0YXFGY2t6WWtNYzA5MjktWmNtV2Q3VXpSRjdOWVJQTGZYbGIySjZIX01UWGZpVg?oc=5",
+   "date": "2026-11-30",
+   "source": "The Cryptonomist"
   },
   {
-   "title": "Inside Coinbase’s $250 Billion Playbook for Post-Quantum Bitcoin Custody - Decrypt",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Mdmdha25mRzRaQV9Tc2NXalRvVFNsVHVNSVlsdXJCcEpBMTltbXlyMWRfSW93dW16czRQX0VOUU1maTFwcjRGcGwtblJBQmhFQUMtRUM0WVR6UVctOUhoN0N2dDVpLXAxaVV3bVZLNGZDZFgwZ3NIa0x3Uno?oc=5",
-   "date": "2026-09-22",
-   "source": "Decrypt"
+   "title": "Localhost Unveils NAEST to Protect Bitcoin From Future Quantum Attacks - Coin Edition",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzhYUVhkY3U2UEw5RTJZSzg0NGwzYl9mUl95R294RnE3UG5MbUtEWmRHOTdtNWVGN3RFSTFxNlBPQkF6dnYxZnk1ZFFDRnUxbzNYSFVQdFE2aE9sUzRPOWtFWGh4d2JoRjhDYnZ0ZHZKT3hzbVhQTHd2bUNEWlFuVHF5ZndXTDFLX1pCVTNyNWtCcElWTE1MRXRBLU0?oc=5",
+   "date": "2026-11-30",
+   "source": "Coin Edition"
   },
   {
-   "title": "RSA-896 Cracked with Claude AI, Second Factoring Record in Sixteen Days - Tech Times",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbWFfMGZUZDJaUzBpdWd1SVBoSE9tMU4wZF92QWVCYV83a25ldXJOU2gzdGM0emo3aGc5VllQLXJVczZZQmJhXzNvY3hKeC1pZmdBc0xxZm9zd01UTGU2SFk4Y2owdDF1SUN0RDFWai1wZk5VVXFPQ0ZxdzdSTTd4TnBHRFlCVkdkallsREwxMlVGSEhXd1dJa0R0TEl5WVNjSllsVG4yZVNZdG9reEFIekdpY3ZtbmtF?oc=5",
-   "date": "2026-09-20",
-   "source": "Tech Times"
+   "title": "Elon Musk’s rumours about AI lab cracking RSA-2048 remain unproven - Ticker News",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUHlfaVMzd2s4Wmtydl9EbVA5TXRlS1NmdlBvdUtYWENQWm12b3dpMVVHNnhmOGlvU01ueVdXNlJET25EY2hBWHFXMV9jRlh3ZnFhSmowLXVibzlyTFFaSnpqLVQ3R21YUUVOQ1Y2eGxUR0QzSTdTV3p5LUpuRk1qeG1jRmoyajdVOHlPVGo3ZlJVdw?oc=5",
+   "date": "2026-11-29",
+   "source": "Ticker News"
   },
   {
-   "title": "Bitcoin Quantum Risk: 7M BTC Exposed, BIP-360 Still Just a Proposal [2026] - shattered.io",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54dGduNncyNUdqMklVS1ZKVy0wM2RreC1IWkVQYlpiTUdzSVFqVGw3b3psYnM1N3IyR3BNZ21TVFR2c2lDYWd1SXI1QV9lTjJsX3AwdG54WmozMXFFZWlxZ2lsNGZSQQ?oc=5",
-   "date": "2026-09-20",
-   "source": "shattered.io"
+   "title": "If It’s True That AI Has Cracked the RSA-2048 Encryption System, How Will Bitcoin Be Affected? - Cryptonews.net",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55Z0JFam5hNDBib2laUHVDUzRIQ3lyNDhCa3hKOVBjX0kwbGd0aktSUUtra0pfcDNVSlVvOGtYdHJxUEY5NWhFWDg2ek9WVlUxUGFQVG14c0FFdw?oc=5",
+   "date": "2026-11-29",
+   "source": "Cryptonews.net"
   },
   {
-   "title": "Qubit Yield Is Missing From Headline CRQC Estimates - PostQuantum.com",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXcWowX3NiT2ptNWxrMDhxbW0wdnNhLW93VHdUSVpXUTJ5ZmRnSFFiaUo5cHl1Mkc3N2JGWVVONzhEQ0FNOVd0RW83Q1VoeXNqSmoyMFAyLTVIa3F2N1B4Z01xc3o4ekpjZWxLT2ZYcWI5SENFUGlxbQ?oc=5",
-   "date": "2026-09-18",
-   "source": "PostQuantum.com"
+   "title": "Musk reportedly heard an unverified claim that a frontier lab may have broken or weakened RSA-2048 encryption - Digg",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1vem1YN1d2NTFqVHJvRFc4d1d1ODdtZFc2MThaVERfYzV5Tnp3Z21LS0tObjVaeDNmR2lJSDZnTTZkQXN5?oc=5",
+   "date": "2026-11-29",
+   "source": "Digg"
   },
   {
-   "title": "Moving Bitcoin’s Post-Quantum Readiness Forward - Coinbase",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMTBMaDAwNWZkalVENVU2ZVpBR2ctWWJhcDJPNkNCUXp6aWJyU2dPdVdESll1czZGNjFBRFJwbWU2X0djRXRreEloLW8wZUJIaXJpdmVjczhBcWxqSkhCZ29mZndKYnBEWkQzOUNzYkx5OXRTYTZ6N3dPNnZKbVFjVTdn?oc=5",
-   "date": "2026-09-09",
-   "source": "Coinbase"
-  },
-  {
-   "title": "The First Quantum-Resistant Bitcoin Transaction Has Been Mined - Gizmodo",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWTZuWWFSZ3loOFRTNFFwSV8wNHBjVmRqekZCNUQtdHFaSGxGU0RaQzFjVV83TGdQdkRJTEtNWDRUOHhBNmdOWEE4Q1p0c0gxLWk5QVBsSkRBU29CcG5Qd1YzR3VQTWNsTE1BZk8zaE1vbk5SQXdOeVlmaGU5STBmOUhGOXRreGJaZDFuTWh0NUhBY1czNjZEQQ?oc=5",
-   "date": "2026-08-30",
-   "source": "Gizmodo"
-  },
-  {
-   "title": "StarkWare Researcher Demonstrates Quantum-Resistant Bitcoin Transaction - The Quantum Insider",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeUMwaFkyQkQwd0gyYlg4cDlaYWM3NE1vdlVnYjBOU2xGZjVPV210ZjZBOEU5RTk1TGVvWGMxU2VsVURHQ1dDalFNTEg5eGhMSVBMS2JPNUhKSzl1SW5tU3lPcEtZcEpIWVdSc0ZVNUFxNDMzbF84TEUtQl81a1NSWldudUZaaU5KMkY3bk5pbm5sNXVraHdCVTJZRnBFWU5Oam5JTGNMdlFEMmNSVUIxOHZDYw?oc=5",
-   "date": "2026-08-27",
-   "source": "The Quantum Insider"
-  },
-  {
-   "title": "First quantum-resistant Bitcoin transaction successfully executed, StarkWare says - The Block",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSzNtbWRQOFYzRV9TeW15eFg0U1ViMU45T2NIY2V5YzJSWFQtMU90cm41NUtWSGJEVWRudXdzQ0JmOUtrVUV4UXJkN0tOM01pM09kbEhfNl8xaTNUZkJFODJ5QWJMNDRjTUxqMkJ4Y2VNYkRtYmpvdkNmTDVmeGx0cjJlbnJudVlDVmRPS1dQZ0ZrVXBmenFqV1NraUlGcmwxX014c3NrMzY?oc=5",
-   "date": "2026-08-26",
-   "source": "The Block"
-  },
-  {
-   "title": "AI enthusiast unlocks and mods BIOS with Claude Code — AI defeats RSA-2048 signature checks and unlocks 55 hidden settings - Tom's Hardware",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbHJfZHNfSm9mdzBHMGgyeW9xR3ZWWWsteUEwcVVldlVYSVR4MlNFMUI2UzZ5WmZIbnRWZjB0TTVlOHk5X0RWU01sZmNpNU4wa3lEZXdXXzB5SUpwOWNoaEJfc3dDY0NkWE5Jdk9Uc1dWOEZUMTNSYTZVMjBMbVlDU1RzMHNud08wLVI1WGlCaDNaMGJHUDNGa1h6VGY4bXR2SnFuSjRfVHBHeERGbnN1c0tvVTdUdXFFSmJXZFJWYVpSX0tLQ0ZTSDI4MFoxZDVKdF9TVXJzOWE3NHQzcUE?oc=5",
-   "date": "2026-08-03",
-   "source": "Tom's Hardware"
-  },
-  {
-   "title": "Quantum Resistant Cryptocurrency, The Complete 2026 Guide - Quantum Zeitgeist",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01SHpPVkRVUks1elhpQWd5UURLUHc0aGxnd0VLQjJrVFJ3LXd6LVI3clRoWWUybFgtVF9Eb0lNbmttS0VJM2RrWlpOVFpmRnNFMm94QmZVX1NZZlUzMV9WV0Z1WGczUUhsTmk5V213RQ?oc=5",
-   "date": "2026-07-26",
-   "source": "Quantum Zeitgeist"
-  },
-  {
-   "title": "Coinbase Works On Post-Quantum Future For Bitcoin - Bitcoin Magazine",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93U0kwNjJBdmFWVkhpbDRSU2hjdHJVRm93amhIWnliaVpCUGRuOGcyaGMyLTFLZDRvM0hRR0ozYnBWQ2gyVnJlVkUzOEp0UC1NUDdYaG5rV2p5M2hBS1d0SUR5NktsZzZXT0lkUGkwd1FoYlR3XzZWRjI4dHR3QQ?oc=5",
-   "date": "2026-07-23",
-   "source": "Bitcoin Magazine"
-  },
-  {
-   "title": "Quantum Resistant Bitcoin, The Complete 2026 Guide - Quantum Zeitgeist",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nNzJTc3p2ek9tZmxMck11UFVRUElqYkZBWkVVM05tMmNkSzFvcUg1NlprOW5qVzBUazBNVmNaR0U0bi1LVl9fQTJ2UTVoR3h3TEJJYXZ4SWhtczNmcUtYQTRibDBsQQ?oc=5",
-   "date": "2026-07-21",
-   "source": "Quantum Zeitgeist"
-  },
-  {
-   "title": "Improved Research and Roadmaps For Quantum to Crack Main Internet Security RSA-2048 - NextBigFuture.com",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdGM2d0cwRDRHNHRXNkRQU1RJNmJNLWFDVnFncGx1U240Zldiem5qakthQTQzdkF2VGE5UGhyeGVOQkNnRUdVdjE2TzhvSklaYjd5VGl0OWhUNmZteEtLSW1FU2Q3QXhmYXl2dEhHUjVOOUNEVTBkckJQMjdYTlNWU0dOeklkdHpDQW4wSXlzSnQxMzdSVlN2Nmp6Yi1MNTNWZmpyWlota19yUDNlTjNwdjhWb1lVVVJUeXBNN0tQcF9ZQ2JY?oc=5",
-   "date": "2026-07-10",
-   "source": "NextBigFuture.com"
-  },
-  {
-   "title": "Crypto firms prepare defenses as quantum threat to encryption draws nearer - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQnZuN29MZHJtVi1IMFQ0b3Q0cGtJMFdVVHpVZ0M0U2d4OEdGSDg1VWg1YWtmMWFkMVdsNnJPMHhSZEQ5Rkp0bkNadVRVaWc1SlBTVmJINWk0SHptNlpuREVZcEV6TFZRYVNSclRiQ252c2NpdFk4SjBkbDR1ODJNbHlIWUVnaVNiWkFrcUJic0xoSTJpMUdpQU1UTXpUNzdwTndRSE5mb3lad21xUUJvYzdwSVRZa1I4OXFyLTRR?oc=5",
-   "date": "2026-07-08",
-   "source": "Reuters"
-  },
-  {
-   "title": "Trump Order Sets 2030 Deadline for Federal Post-Quantum Crypto Migration - The Hacker News",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6YmZENkVHa0VZb0xlMmg2a2V3dFV6V0QwR3R4dnNyQXVMdjJfOXBzWDc4RXFPdEZJSXd6MllNdEN2X2Z0VG8xLUhOYWhrQ3NiUTRfY0ZtczZuU3RfRG1wamtTdVRyWGNRcWxnYnNublNvMUJGNmFudTZJWGgtZw?oc=5",
-   "date": "2026-06-23",
-   "source": "The Hacker News"
-  },
-  {
-   "title": "Bitcoin Developers Propose Bitcoin Quantum Migration Plan That Would Freeze Legacy Coins - Bitcoin Magazine",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rTjZ0V09XUHNnWDNEWVAtS1dtNG1ocnJWZDZKbFU3Y092N1o2RmdzX2dBYmxiMmllZUg4ZE11RHBUZUxDVTFsYm4xVVFYR0ZCSnJQVFY5Nl9SWVNaTlJpbDNudlp4ay1fRVYyWVY2ZXJ4OUY2Sm05dmdMbXo?oc=5",
-   "date": "2026-04-15",
-   "source": "Bitcoin Magazine"
-  },
-  {
-   "title": "Architecture Matters as Much as the Algorithm: Q-CTRL's Heterogeneous Quantum Computer Design Cuts RSA-2048 to 190k-381k Qubits - PostQuantum.com",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOX0JrVVVaRDRfaHkzNEJtVExuRmlyRWJEaGFROXg4QTRPdzZSazliWlJ3Q2ZHZ2hkZFlWN2x2Zmhha0p3RF9VQ0E0NXFOVTFNUS1jdlUzT3RmcG04eXVPeGlyWXpnWUtpREpoLUNHclhFTU5PQnVJTGI1UDV1ZGtjTHFn?oc=5",
-   "date": "2026-04-09",
-   "source": "PostQuantum.com"
+   "title": "Cryptography Incident Review Group and the RSA-2048 rumor - Kingy AI",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QbndSYURnbWo1SWU5MGVpWHBNd29UalJwbHY1SU1NRTFpQlo1bGNVOHB5VWRfTGtPOWp3UDdEaHMzY0tmdmZVTXAtMG1sTldaaTNZVmRWWnZSMGprY1J5R1VrSHRaVy01?oc=5",
+   "date": "2026-11-29",
+   "source": "Kingy AI"
   }
  ],
  "errors": [],
